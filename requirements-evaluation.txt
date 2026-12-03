@@ -1,0 +1,5 @@
+-r requirements-inference.txt
+scipy==1.16.1
+scikit-image==0.25.2
+rasterio==1.4.3
+pillow==13.0.0
