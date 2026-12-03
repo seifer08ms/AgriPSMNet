@@ -1,0 +1,2186 @@
+[
+  {
+    "file_id": "AT_8328",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_8328_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_8328_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5049",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5049_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5049_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_7766",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_7766_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_7766_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5656",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5656_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5656_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_8631",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_8631_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_8631_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6613",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6613_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6613_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_3655",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_3655_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_3655_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_7986",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_7986_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_7986_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6325",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6325_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6325_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_3271",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_3271_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_3271_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_3198",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_3198_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_3198_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6445",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6445_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6445_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5582",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5582_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5582_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6789",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6789_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6789_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5480",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5480_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5480_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6631",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6631_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6631_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5569",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5569_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5569_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_7950",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_7950_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_7950_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_8001",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_8001_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_8001_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6830",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6830_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6830_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_7132",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_7132_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_7132_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_7879",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_7879_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_7879_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_9458",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_9458_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_9458_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6032",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6032_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6032_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_1419",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_1419_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_1419_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5006",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5006_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5006_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_3866",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_3866_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_3866_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6560",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6560_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6560_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5336",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5336_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5336_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_390",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_390_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_390_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6303",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6303_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6303_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_9643",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_9643_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_9643_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_697",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_697_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_697_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1973",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1973_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1973_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_512",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_512_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_512_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_580",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_580_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_580_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1553",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1553_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1553_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_571",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_571_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_571_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_188",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_188_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_188_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1362",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1362_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1362_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1194",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1194_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1194_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_635",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_635_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_635_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1067",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1067_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1067_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_819",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_819_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_819_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_2604",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_2604_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_2604_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_449",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_449_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_449_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_3400",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_3400_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_3400_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_638",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_638_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_638_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1972",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1972_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1972_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_376",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_376_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_376_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1131",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1131_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1131_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_636",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_636_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_636_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1617",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1617_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1617_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_3515",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_3515_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_3515_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1234",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1234_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1234_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_2419",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_2419_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_2419_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1423",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1423_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1423_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1001",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1001_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1001_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_430",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_430_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_430_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_867",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_867_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_867_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_2912",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_2912_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_2912_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_583",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_583_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_583_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1251",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1251_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1251_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1004",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1004_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1004_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_20555",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_20555_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_20555_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_48912",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_48912_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_48912_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_43993",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_43993_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_43993_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_19395",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_19395_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_19395_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_39395",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_39395_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_39395_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_61065",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_61065_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_61065_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_70125",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_70125_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_70125_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_33849",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_33849_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_33849_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_55866",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_55866_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_55866_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_36919",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_36919_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_36919_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_25563",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_25563_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_25563_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_40754",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_40754_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_40754_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_39287",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_39287_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_39287_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_21886",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_21886_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_21886_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_58050",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_58050_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_58050_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_55105",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_55105_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_55105_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_33853",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_33853_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_33853_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_55880",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_55880_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_55880_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_36695",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_36695_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_36695_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_35939",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_35939_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_35939_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_71497",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_71497_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_71497_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_39286",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_39286_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_39286_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_38539",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_38539_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_38539_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_49505",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_49505_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_49505_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_15661",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_15661_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_15661_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_50322",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_50322_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_50322_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_52359",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_52359_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_52359_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_19137",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_19137_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_19137_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_44775",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_44775_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_44775_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_50312",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_50312_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_50312_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_31584",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_31584_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_31584_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_15279",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_15279_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_15279_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_156",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_156_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_156_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_113",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_113_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_113_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_67",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_67_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_67_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_191",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_191_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_191_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_75",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_75_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_75_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_112",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_112_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_112_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_132",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_132_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_132_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_57",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_57_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_57_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_30",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_30_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_30_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_127",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_127_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_127_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_85",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_85_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_85_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_213",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_213_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_213_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_138",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_138_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_138_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_172",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_172_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_172_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_155",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_155_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_155_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_134",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_134_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_134_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_69",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_69_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_69_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_215",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_215_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_215_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_55",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_55_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_55_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_193",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_193_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_193_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_154",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_154_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_154_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_180",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_180_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_180_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_236",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_236_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_236_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_106",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_106_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_106_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_101",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_101_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_101_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_237",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_237_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_237_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_109",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_109_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_109_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_150",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_150_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_150_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_117",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_117_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_117_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_219",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_219_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_219_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_149",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_149_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_149_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_71",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_71_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_71_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3792",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3792_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3792_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4365",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4365_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4365_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3425",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3425_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3425_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3173",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3173_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3173_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_254",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_254_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_254_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_1577",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_1577_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_1577_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3374",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3374_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3374_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_1814",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_1814_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_1814_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2129",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2129_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2129_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_1266",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_1266_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_1266_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3268",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3268_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3268_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4455",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4455_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4455_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2985",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2985_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2985_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3271",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3271_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3271_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3182",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3182_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3182_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3446",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3446_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3446_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3665",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3665_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3665_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4272",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4272_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4272_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3751",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3751_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3751_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2210",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2210_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2210_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4989",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4989_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4989_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4040",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4040_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4040_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_5057",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_5057_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_5057_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3478",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3478_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3478_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2131",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2131_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2131_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4909",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4909_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4909_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2951",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2951_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2951_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3362",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3362_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3362_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3024",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3024_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3024_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_1262",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_1262_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_1262_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2736",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2736_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2736_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4450",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4450_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4450_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_30160",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_30160_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_30160_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_32845",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_32845_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_32845_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_32439",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_32439_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_32439_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_30543",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_30543_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_30543_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_18974",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_18974_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_18974_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_11627",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_11627_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_11627_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_21667",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_21667_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_21667_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_31340",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_31340_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_31340_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_37469",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_37469_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_37469_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_6243",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_6243_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_6243_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_30928",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_30928_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_30928_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_13868",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_13868_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_13868_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_15024",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_15024_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_15024_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_11566",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_11566_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_11566_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_17330",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_17330_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_17330_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_27809",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_27809_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_27809_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_14693",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_14693_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_14693_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_18210",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_18210_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_18210_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_10808",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_10808_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_10808_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_30594",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_30594_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_30594_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_16574",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_16574_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_16574_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_18115",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_18115_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_18115_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_8518",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_8518_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_8518_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_30932",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_30932_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_30932_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_33234",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_33234_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_33234_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_26677",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_26677_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_26677_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_15090",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_15090_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_15090_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_25882",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_25882_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_25882_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_4325",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_4325_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_4325_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_42208",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_42208_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_42208_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_43574",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_43574_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_43574_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_6612",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_6612_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_6612_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2323",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2323_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2323_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1961",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1961_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1961_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_423",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_423_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_423_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1781",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1781_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1781_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2282",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2282_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2282_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2010",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2010_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2010_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1329",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1329_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1329_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1432",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1432_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1432_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_364",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_364_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_364_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2413",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2413_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2413_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1641",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1641_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1641_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_756",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_756_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_756_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2373",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2373_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2373_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_371",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_371_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_371_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_813",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_813_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_813_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_202",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_202_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_202_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2415",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2415_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2415_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1606",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1606_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1606_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_759",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_759_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_759_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2057",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2057_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2057_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1351",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1351_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1351_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1119",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1119_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1119_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1081",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1081_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1081_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2326",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2326_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2326_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2324",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2324_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2324_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1783",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1783_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1783_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_762",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_762_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_762_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1476",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1476_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1476_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_158",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_158_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_158_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_940",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_940_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_940_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_846",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_846_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_846_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1326",
+    "split": "train",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1326_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1326_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_9525",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_9525_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_9525_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_1275",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_1275_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_1275_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_4610",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_4610_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_4610_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6697",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6697_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6697_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_8792",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_8792_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_8792_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_7031",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_7031_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_7031_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6618",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6618_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6618_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6377",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6377_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6377_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1433",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1433_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1433_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_870",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_870_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_870_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1395",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1395_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1395_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1856",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1856_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1856_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_700",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_700_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_700_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_760",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_760_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_760_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_3765",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_3765_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_3765_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1081",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1081_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1081_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_37445",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_37445_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_37445_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_59729",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_59729_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_59729_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_21071",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_21071_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_21071_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_56438",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_56438_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_56438_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_53374",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_53374_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_53374_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_43156",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_43156_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_43156_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_26451",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_26451_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_26451_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_29301",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_29301_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_29301_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_171",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_171_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_171_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_33",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_33_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_33_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_140",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_140_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_140_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_72",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_72_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_72_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_70",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_70_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_70_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_76",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_76_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_76_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_121",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_121_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_121_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_144",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_144_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_144_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3199",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3199_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3199_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3192",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3192_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3192_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_1896",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_1896_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_1896_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2647",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2647_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2647_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2030",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2030_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2030_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_1810",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_1810_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_1810_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_717",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_717_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_717_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3712",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3712_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3712_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_35541",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_35541_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_35541_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_27041",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_27041_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_27041_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_30088",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_30088_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_30088_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_47232",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_47232_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_47232_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_15867",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_15867_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_15867_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_18182",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_18182_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_18182_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_30466",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_30466_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_30466_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_22392",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_22392_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_22392_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2367",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2367_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2367_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_334",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_334_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_334_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1883",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1883_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1883_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_859",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_859_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_859_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_941",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_941_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_941_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2100",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2100_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2100_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2196",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2196_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2196_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_2280",
+    "split": "val",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_2280_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_2280_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_9464",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_9464_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_9464_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_10334",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_10334_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_10334_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_900",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_900_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_900_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_3286",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_3286_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_3286_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6004",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6004_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6004_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5822",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5822_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5822_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_5932",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_5932_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_5932_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_2013",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_2013_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_2013_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_7871",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_7871_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_7871_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_2314",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_2314_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_2314_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_8207",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_8207_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_8207_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "AT_6306",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/AT/AT_6306_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/AT/AT_6306_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_3333",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_3333_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_3333_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1125",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1125_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1125_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_698",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_698_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_698_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1613",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1613_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1613_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_1851",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_1851_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_1851_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_521",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_521_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_521_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_3637",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_3637_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_3637_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_552",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_552_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_552_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_66",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_66_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_66_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_949",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_949_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_949_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_3580",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_3580_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_3580_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "ES_2720",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/ES/ES_2720_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/ES/ES_2720_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_26880",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_26880_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_26880_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_21089",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_21089_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_21089_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_43137",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_43137_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_43137_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_55396",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_55396_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_55396_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_27426",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_27426_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_27426_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_16660",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_16660_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_16660_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_15860",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_15860_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_15860_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_18141",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_18141_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_18141_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_26948",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_26948_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_26948_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_48501",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_48501_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_48501_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_17495",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_17495_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_17495_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "FR_37199",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/FR/FR_37199_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/FR/FR_37199_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_95",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_95_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_95_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_239",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_239_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_239_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_178",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_178_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_178_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_77",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_77_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_77_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_152",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_152_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_152_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_141",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_141_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_141_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_122",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_122_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_122_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_174",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_174_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_174_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_44",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_44_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_44_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_128",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_128_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_128_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_65",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_65_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_65_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "LU_107",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/LU/LU_107_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/LU/LU_107_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_1176",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_1176_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_1176_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3069",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3069_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3069_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4130",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4130_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4130_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3272",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3272_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3272_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4121",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4121_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4121_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2179",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2179_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2179_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4520",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4520_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4520_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2909",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2909_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2909_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_2188",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_2188_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_2188_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_3971",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_3971_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_3971_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4753",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4753_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4753_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "NL_4293",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/NL/NL_4293_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/NL/NL_4293_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_35922",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_35922_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_35922_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_44547",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_44547_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_44547_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_16955",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_16955_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_16955_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_13874",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_13874_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_13874_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_25833",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_25833_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_25833_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_16564",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_16564_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_16564_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_22833",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_22833_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_22833_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_30078",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_30078_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_30078_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_37188",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_37188_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_37188_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_23974",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_23974_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_23974_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_15100",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_15100_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_15100_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SE_31320",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SE/SE_31320_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SE/SE_31320_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1877",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1877_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1877_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_760",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_760_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_760_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1112",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1112_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1112_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1287",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1287_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1287_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1193",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1193_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1193_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_534",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_534_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_534_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1149",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1149_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1149_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1285",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1285_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1285_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_104",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_104_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_104_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1398",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1398_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1398_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_336",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_336_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_336_ortho_1m_512.tif"
+  },
+  {
+    "file_id": "SI_1909",
+    "split": "test",
+    "orthophoto_masks_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/masks/SI/SI_1909_ortholabel_1m_512.tif",
+    "orthophoto_images_file_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/orthophoto/images/SI/SI_1909_ortho_1m_512.tif"
+  }
+]

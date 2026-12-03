@@ -1,0 +1,108 @@
+{
+  "selection": "Within archived candidate tiles, aligned 32x32 windows with agricultural fraction strictly between .18 and .82 and at least10 mixed cells. Keep positive excess errors over MF-U-Net. Sort by excess,crop_id,top,left; choose the largest excess for DynamicEarthNet and lower median for the other datasets.",
+  "cases": [
+    {
+      "dataset": "dynamic",
+      "seed": 42,
+      "eligible_windows": 336,
+      "selection_rank": 335,
+      "candidate_index": 7,
+      "crop_id": "2459_4406_13-19S:0:384",
+      "identity": {
+        "crop_id": "2459_4406_13-19S:0:384",
+        "scene_id": "2459_4406_13-19S",
+        "region": "2459_4406_13-19S",
+        "top": "0",
+        "left": "384",
+        "fine_m": "3",
+        "mixed_cells": "248"
+      },
+      "top": 56,
+      "left": 12,
+      "side": 32,
+      "mixed_cells": 35,
+      "errors": {
+        "ours": 90,
+        "jia_mfunet": 79,
+        "buildformer": 104
+      },
+      "excess": 11
+    },
+    {
+      "dataset": "ai4",
+      "seed": 42,
+      "eligible_windows": 199,
+      "selection_rank": 99,
+      "candidate_index": 3,
+      "crop_id": "NL_4130_0_0",
+      "identity": {
+        "crop_id": "NL_4130_0_0",
+        "scene_id": "NL_4130",
+        "region": "NL_4130",
+        "country": "NL",
+        "split": "test",
+        "top": "0",
+        "left": "0",
+        "mixed_cells": "82"
+      },
+      "top": 24,
+      "left": 36,
+      "side": 32,
+      "mixed_cells": 16,
+      "errors": {
+        "ours": 8,
+        "jia_mfunet": 7,
+        "buildformer": 36
+      },
+      "excess": 1
+    },
+    {
+      "dataset": "gf2",
+      "seed": 42,
+      "eligible_windows": 72,
+      "selection_rank": 35,
+      "candidate_index": 1,
+      "crop_id": "GF2_PMS2__L1A0001876775-MSS2.tif:1280:4224",
+      "identity": {
+        "crop_id": "GF2_PMS2__L1A0001876775-MSS2.tif:1280:4224",
+        "scene_id": "GF2_PMS2__L1A0001876775-MSS2.tif",
+        "region": "GF2_PMS2__L1A0001876775-MSS2.tif",
+        "split": "val",
+        "top": "1280",
+        "left": "4224",
+        "mixed_cells": "81",
+        "rank": "5d91219ded9ad11c33db99a25b5395df6cb7913513ddf922994d0e72857b77de"
+      },
+      "top": 68,
+      "left": 12,
+      "side": 32,
+      "mixed_cells": 10,
+      "errors": {
+        "ours": 8,
+        "jia_mfunet": 7,
+        "buildformer": 8
+      },
+      "excess": 1
+    }
+  ],
+  "files": {
+    "audit/editorial_restore_20261106/candidate_cases.json": "61327777a2bc9c402650b7275e8b98a02f63fc55222b17c3e862e4d65dc96f8b",
+    "figures/editorial_cases_20261106/dynamic_ours.npz": "3ea2f572b22945ea14857d0ce87c007b13ac5703a69cd659a93a510772f4e131",
+    "figures/editorial_cases_20261106/dynamic_jia_mfunet.npz": "68cf6fbe720ed5e8c19a75526c3ee475a82822c5d9984f63c97df60c89e8f372",
+    "figures/editorial_cases_20261106/dynamic_buildformer.npz": "37de2b656f2d8567f946764c0f04716e75b4e7265c893459a3fc8e4e7ea2864c",
+    "figures/editorial_cases_20261106/dynamic_rgb.npz": "1a3aae71c3703240eeb95248abff7bd0cc2cd3b898713366a08e44c696c9e1b5",
+    "runs/factorial_ablation_20261107/dynamic/evaluation/seed_42/per_crop.csv.gz": "3e5abf747a37f626fb9552eb1319852db50c3376a5208d849fa49039d623df3f",
+    "audit/narrative_revision_20261106/ai4_candidate_cases.json": "2d5bf4d75f82dac2a99bd9a1fe5ac36699c9b192b190750d1be2b3828fc47881",
+    "figures/ai4_domain_cases_20261106/ai4_ours.npz": "6a2caac91490b2b78e741cc663edb338ccba55b2805c633e27dc6c152676fe23",
+    "figures/ai4_domain_cases_20261106/ai4_jia_mfunet.npz": "ab9565331c7a92fcf4573c76b1951d042e00e924933e06a4e83dd7d6e6a0f560",
+    "figures/ai4_domain_cases_20261106/ai4_buildformer.npz": "40fbdd7b9635d8fe9143e02e9bda8d29cb1b3357acee202d4b54a604ef1e6ebd",
+    "figures/ai4_domain_cases_20261106/ai4_rgb.npz": "9bd8cd791ddb9026940b817d718410191de032906694bc504bb9f2d350317eaa",
+    "runs/factorial_ablation_20261107/ai4/evaluation/seed_42/per_crop.csv.gz": "72ceee1f29aaa0f68200c9c794f93783391999965dd096ae8bf766f6b22d1c1b",
+    "audit/three_dataset_revision_20261107/gf2_candidate_cases.json": "893703327ddba7e1524e3dd7a4397362d91b95b458ad589ea5f21213202c544b",
+    "figures/gf2_ai4_cases_20261107/gf2_ours.npz": "2644133f2eaba98532999df31a06c2ab3d60bb37e95522bcc32310dbc1652212",
+    "figures/gf2_ai4_cases_20261107/gf2_jia_mfunet.npz": "523f57a81a9ff7863137541b8d92598c363addec66008ec8e3ed2e732542620f",
+    "figures/gf2_ai4_cases_20261107/gf2_buildformer.npz": "3f7fb61afa5813621e4df942d1e356791101bd33c3621a8e5a6c4213c203c86a",
+    "figures/gf2_ai4_cases_20261107/gf2_rgb.npz": "a207e0d1312e86ed3fda6231eef6cb8984847f437874835dd7aa0800ba6ab265",
+    "runs/fbp_weight_sources_20261107/ai4/seed_42/without_meso/per_crop.csv.gz": "e396aab3905b39cb0f6ea2fb2c15d761e2279e85a8c8438997a89ed935bf92cd"
+  }
+}

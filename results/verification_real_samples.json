@@ -1,0 +1,108 @@
+{
+  "preprocessing": {
+    "dynamic": {
+      "x": {
+        "exact_equal": true,
+        "max_abs_error": 0
+      },
+      "y": {
+        "exact_equal": true,
+        "max_abs_error": 0
+      }
+    },
+    "ai4": {
+      "x": {
+        "exact_equal": true,
+        "max_abs_error": 0
+      },
+      "y": {
+        "exact_equal": true,
+        "max_abs_error": 0
+      }
+    },
+    "fbp": {
+      "x": {
+        "exact_equal": true,
+        "max_abs_error": 0
+      },
+      "y": {
+        "exact_equal": true,
+        "max_abs_error": 0
+      }
+    }
+  },
+  "real_samples": [
+    {
+      "dataset": "dynamic",
+      "seed": 17,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 8.741488383780285e-05
+    },
+    {
+      "dataset": "dynamic",
+      "seed": 42,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 4.458359138117028e-05
+    },
+    {
+      "dataset": "dynamic",
+      "seed": 73,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 0.0001351398706726187
+    },
+    {
+      "dataset": "ai4",
+      "seed": 17,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 1.0362705420235985e-05
+    },
+    {
+      "dataset": "ai4",
+      "seed": 42,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 9.94781165442049e-07
+    },
+    {
+      "dataset": "ai4",
+      "seed": 73,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 1.3878614472694525e-05
+    },
+    {
+      "dataset": "fbp",
+      "seed": 17,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 4.825282722324055e-06
+    },
+    {
+      "dataset": "fbp",
+      "seed": 42,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 1.1891853940943196e-05
+    },
+    {
+      "dataset": "fbp",
+      "seed": 73,
+      "spatial_count_differences": {},
+      "NLL_absolute_error": 2.4893945816408097e-07
+    }
+  ],
+  "API_evaluation_agreement": [
+    {
+      "dataset": "dynamic",
+      "seed": 42,
+      "inference_API_matches_evaluation_spatial_statistics": true
+    },
+    {
+      "dataset": "ai4",
+      "seed": 42,
+      "inference_API_matches_evaluation_spatial_statistics": true
+    },
+    {
+      "dataset": "fbp",
+      "seed": 42,
+      "inference_API_matches_evaluation_spatial_statistics": true
+    }
+  ],
+  "scope": "One manifest-selected real tile from each of three datasets, each evaluated with three seeds and eight outer views on CPU. Spatial sufficient statistics are compared with archived CUDA results. No full-dataset inference or retraining is claimed."
+}

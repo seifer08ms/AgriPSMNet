@@ -1,0 +1,34 @@
+{
+  "target": "agriculture",
+  "scale": 4,
+  "training_allowed": true,
+  "purpose": "ai4_official_split_in_domain",
+  "splits": {
+    "train": {
+      "crops": 3584,
+      "regions": 224,
+      "scenes": 224,
+      "mixed_cells": 127364,
+      "crops_with_mixed": 1998
+    },
+    "val": {
+      "crops": 896,
+      "regions": 56,
+      "scenes": 56,
+      "mixed_cells": 31377,
+      "crops_with_mixed": 479
+    },
+    "test": {
+      "crops": 1344,
+      "regions": 84,
+      "scenes": 84,
+      "mixed_cells": 42782,
+      "crops_with_mixed": 670
+    }
+  },
+  "reference_resolution_m": 1,
+  "coarse_resolution_m": 4,
+  "positive_class": "registered agricultural parcel extent, band 1",
+  "split_unit": "official scene",
+  "countries": 7
+}

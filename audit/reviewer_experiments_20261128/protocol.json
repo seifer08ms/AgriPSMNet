@@ -1,0 +1,138 @@
+{
+  "seeds": [
+    17,
+    42,
+    73
+  ],
+  "datasets": [
+    "dynamic",
+    "ai4"
+  ],
+  "panel": [
+    "agripsmnet",
+    "jia_mfunet",
+    "jia_mfunet_noise",
+    "gan_srm",
+    "lwganet",
+    "d2ls",
+    "buildformer",
+    "unetformer",
+    "segformer",
+    "pyramidmamba"
+  ],
+  "conditions": {
+    "clean": [
+      0.0,
+      0.0
+    ],
+    "random025": [
+      0.0,
+      0.025
+    ],
+    "random05": [
+      0.0,
+      0.05
+    ],
+    "random10": [
+      0.0,
+      0.1
+    ],
+    "biased20": [
+      0.2,
+      0.1
+    ]
+  },
+  "perturbation": "Per crop standard normal draws keyed only by crop ID and replicate (model seed); common to all methods and nested across levels. Clip fractions to [0,1], count=floor(16*f+0.5). Input fraction remains continuous; support uses rounded count. Reference mixed-cell mask is fixed.",
+  "orientation": "All learned models: one and eight outer probability views on clean input. Uncertainty: one view for comparison networks; AgriPSMNet one and eight views. AgriPSMNet has native plus eight inner encoder calls in both modes.",
+  "decoders": "Marginal top-count and MAP of the same aligned complete-configuration distribution for AgriPSMNet; stable top-count for comparison models; original threshold scores additionally retained for fraction-only networks.",
+  "nll": "Reference count mismatch gives infinite NLL; report infeasible rate and finite matched-count subtotal without substituting an epsilon.",
+  "checkpoints": {
+    "runs/dynamic_training_20261105/professional/jia_mfunet/seed_17/best.pt": "0f9f9ec670e1a4e87cfe5ba16db5798b4cca87e99480269c7859834cafec7fee",
+    "runs/dynamic_training_20261105/professional/jia_mfunet_noise/seed_17/best.pt": "7c477a833c0585846d11a9ae357ec7b29e553bad0edf00d21c9e1141f2c63818",
+    "runs/dynamic_training_20261105/professional/gan_srm/seed_17/best.pt": "aca7ade143d2967002011a79c78be2b5959eb707ae563ec66a9d02dd191d3a45",
+    "runs/dynamic_training_20261105/baselines/lwganet/seed_17/best.pt": "2415e9a343a00612032660440b3aa952db2513955699b27dfa8ac95de4b2619a",
+    "runs/dynamic_training_20261105/baselines/d2ls/seed_17/best.pt": "141df38132dc2689d991f3a22ca1912d7867150a9dba88d103249b77bd3b931b",
+    "runs/dynamic_training_20261105/baselines/buildformer/seed_17/best.pt": "d82ab2dd55d329ae412b757bad87b305ecaff9d7509f06c847c16da9c29faccf",
+    "runs/dynamic_training_20261105/baselines/unetformer/seed_17/best.pt": "801b30bd448f9c7fe3cd6153a285203b9d1223e78749d69afc73d0ac087e28be",
+    "runs/dynamic_training_20261105/baselines/segformer/seed_17/best.pt": "08390d4f40cc231ae266538928ccbc583ed3e2eef7eb1c8e1b4bcabb29be6e92",
+    "runs/dynamic_training_20261105/baselines/pyramidmamba/seed_17/best.pt": "6ad7b44e9e115a244c5aaf0e6a4c08afe12bb6dd28e223e9fe79b5332b645565",
+    "runs/dynamic_context_moe_20261105/seed_17/without_meso/best.pt": "0a325676425384c1a2e4621d4cc118e7e1c56827e7041c36fb338fbf3c0ef70b",
+    "runs/dynamic_training_20261105/professional/jia_mfunet/seed_42/best.pt": "584218a78e29d8f38498ef876688d2e13b01bc2502f6eb3ca2d23bbcccc31e07",
+    "runs/dynamic_training_20261105/professional/jia_mfunet_noise/seed_42/best.pt": "ba8d91175c0934b9112bd1d6419f3dd946876a117979c13ae0aa1f49650f4cd6",
+    "runs/dynamic_training_20261105/professional/gan_srm/seed_42/best.pt": "38429edf7d9be6002f52ec75eb5516f687b7ea35a5ffe3a9eeeba3b75af1538d",
+    "runs/dynamic_training_20261105/baselines/lwganet/seed_42/best.pt": "69fa8683dab11e66afe1c47f48d0636e87fc017e33c6d3be27af5a018cc92c9c",
+    "runs/dynamic_training_20261105/baselines/d2ls/seed_42/best.pt": "e1be7d579bae02bbd74bde2f9e73387346f9c5ffaf2f91a36d04b31600617fac",
+    "runs/dynamic_training_20261105/baselines/buildformer/seed_42/best.pt": "25af721205ec46f1539f860a01b84f38925b50625964fd80b70dfbe586f563d6",
+    "runs/dynamic_training_20261105/baselines/unetformer/seed_42/best.pt": "d9c214bc4f3b6d2aea62e75315d975f659d32f3372e3d1ae92f97835429bd3ee",
+    "runs/dynamic_training_20261105/baselines/segformer/seed_42/best.pt": "bab33a33ad8f32c8b9cefae4bf77db2501dffe313565390492951f1f35f1da8e",
+    "runs/dynamic_training_20261105/baselines/pyramidmamba/seed_42/best.pt": "7c695e75f0c4feb86308408acab3d2023aad68c691d4c75741c760051abf89b0",
+    "runs/dynamic_context_moe_20261105/seed_42/without_meso/best.pt": "6f3f0dda5abe5ff70e398d27c4fcf18af835d8c64deffcc42a15cefc55ff8598",
+    "runs/dynamic_training_20261105/professional/jia_mfunet/seed_73/best.pt": "76e0c77844215a153a171106705f792ff030daca246d9520bd0602bda3876676",
+    "runs/dynamic_training_20261105/professional/jia_mfunet_noise/seed_73/best.pt": "442caa8645f1dade81be9856ea5d2aaaf9c6614e343b08c835213354af698d76",
+    "runs/dynamic_training_20261105/professional/gan_srm/seed_73/best.pt": "a25dcd4c2c80da4e1dbcd2113c3c10c756e1a74816a222a6bf0879e5b9be38e6",
+    "runs/dynamic_training_20261105/baselines/lwganet/seed_73/best.pt": "d14ff1abd84a68232af157db87093c9086cd755aed5a49ace2f92bd145df416e",
+    "runs/dynamic_training_20261105/baselines/d2ls/seed_73/best.pt": "9b8398191aa6c2db748efbfc448149a5db278707370e0503a5b6508132d66054",
+    "runs/dynamic_training_20261105/baselines/buildformer/seed_73/best.pt": "d581e65838bad90a8586e29dccec4a2b445f4e034dafc1774063753c136f0efc",
+    "runs/dynamic_training_20261105/baselines/unetformer/seed_73/best.pt": "e49cd44f392e8612f81fd166a8a6dbea4c160c15d9ca4a2056f9e79485ec3bf4",
+    "runs/dynamic_training_20261105/baselines/segformer/seed_73/best.pt": "cb5373497327f8ebfcc505310425c713eb152935bbfc907ed274dac8e2ec5703",
+    "runs/dynamic_training_20261105/baselines/pyramidmamba/seed_73/best.pt": "dfa26e492412078a6ccfa5b7a146227fb87f2ba5c65e18fd67f9a5807a6fb21b",
+    "runs/dynamic_context_moe_20261105/seed_73/without_meso/best.pt": "a2fe70da93dc212a75d2353182030d07073ca10f688152dfe7448d4fb1551fa4",
+    "runs/ai4_training_20261106/professional/jia_mfunet/seed_17/best.pt": "a0a22da37604e309b32a39f4e4eee6bdeddca98faf5abc909277a7806d0eda8e",
+    "runs/ai4_training_20261106/professional/jia_mfunet_noise/seed_17/best.pt": "5c7e458ea8f275306fecc7e467ae74016374cccabd7166e9758a564a4faf459c",
+    "runs/ai4_training_20261106/professional/gan_srm/seed_17/best.pt": "aca7ade143d2967002011a79c78be2b5959eb707ae563ec66a9d02dd191d3a45",
+    "runs/ai4_training_20261106/baselines/lwganet/seed_17/best.pt": "c052bd53f48a4a38125d327457eed2d2e59484b381179aabdd1dbee8be98e4c9",
+    "runs/ai4_training_20261106/baselines/d2ls/seed_17/best.pt": "8f7a268a4e3d1fd3e93ddede75ea3c4aaea305e7554096347a7598801021dfb7",
+    "runs/ai4_training_20261106/baselines/buildformer/seed_17/best.pt": "dfbbd635d946c671b772f73d3a4c4dd2633932adde4086b8360ae9e58d02d9ee",
+    "runs/ai4_training_20261106/baselines/unetformer/seed_17/best.pt": "0fdd4732974640ce1d15cbf0e547191b426fcdc23e9c1d70a6de360c8ef3fca0",
+    "runs/ai4_training_20261106/baselines/segformer/seed_17/best.pt": "60d4e88938633c3192797e95a271bb6e367ab39bb2d723e892781cb5c5bbaf00",
+    "runs/ai4_training_20261106/baselines/pyramidmamba/seed_17/best.pt": "9ab24241054c20547858dd28f971528d6310d868cba8e3841d716b1d6eaa83b7",
+    "runs/ai4_context_moe_20261106/seed_17/without_meso/best.pt": "08f672e08f58e346f79d52f5823901f88ef9bdb804c5d62dd03acf93a5678a87",
+    "runs/ai4_training_20261106/professional/jia_mfunet/seed_42/best.pt": "80c1a1057d92dbb1014bb24a47dd3287b916079b6319f9ca7ffe4ea4e4f91e4c",
+    "runs/ai4_training_20261106/professional/jia_mfunet_noise/seed_42/best.pt": "ba8d91175c0934b9112bd1d6419f3dd946876a117979c13ae0aa1f49650f4cd6",
+    "runs/ai4_training_20261106/professional/gan_srm/seed_42/best.pt": "38429edf7d9be6002f52ec75eb5516f687b7ea35a5ffe3a9eeeba3b75af1538d",
+    "runs/ai4_training_20261106/baselines/lwganet/seed_42/best.pt": "e960f837167a500720ce78bc0cdf1c8f4795b5e1d8b9c26ff47892d9c010eaa1",
+    "runs/ai4_training_20261106/baselines/d2ls/seed_42/best.pt": "b0eb1821cf66dff3b123b65b8a2c070559a15bf87d4bf03168187ca283c81f76",
+    "runs/ai4_training_20261106/baselines/buildformer/seed_42/best.pt": "18782f77bf248a67d35a9c0349c5d75790f4ce518960aede7d1dc6e42fab5044",
+    "runs/ai4_training_20261106/baselines/unetformer/seed_42/best.pt": "69d0e774f8803db8b9cbc4a9172bfaa56e852bc8cff23b3a4f8b66999656ad79",
+    "runs/ai4_training_20261106/baselines/segformer/seed_42/best.pt": "a8f3a6eb109e761d3116e960cb3219bc3886684fb2f96e7486272843061a66e2",
+    "runs/ai4_training_20261106/baselines/pyramidmamba/seed_42/best.pt": "bc44cba0573161de8b0a8cc1f9cac7f58d07dd407ffb99c1108af04d9ac3af9b",
+    "runs/ai4_context_moe_20261106/seed_42/without_meso/best.pt": "64c5b873048009602ebbcbb25cd5aae545ff8eaca5dd3e335e5486825f559108",
+    "runs/ai4_training_20261106/professional/jia_mfunet/seed_73/best.pt": "8baaa373ec5ea39f8b76b05ac4f7dfe7194f12d22a603d42d31d9d14953311d6",
+    "runs/ai4_training_20261106/professional/jia_mfunet_noise/seed_73/best.pt": "442caa8645f1dade81be9856ea5d2aaaf9c6614e343b08c835213354af698d76",
+    "runs/ai4_training_20261106/professional/gan_srm/seed_73/best.pt": "307dd7ed7a2b085efc742280a9dac392eb290276272ca904ac0cc1dc839c393a",
+    "runs/ai4_training_20261106/baselines/lwganet/seed_73/best.pt": "5b16177b2f83285b99261e96bed49e08ea9474bb2df0c605317cc3decd59395d",
+    "runs/ai4_training_20261106/baselines/d2ls/seed_73/best.pt": "94c4168178e781f5436aa96e434366727c4b415eae92e23dc2223a859d17d0b6",
+    "runs/ai4_training_20261106/baselines/buildformer/seed_73/best.pt": "6d97d0df1b71716170295df7d177eb35a236e461ee894c433ce1e1341a1ae6d7",
+    "runs/ai4_training_20261106/baselines/unetformer/seed_73/best.pt": "306a252cdd725a33cf1a7d471035c0706af79ace4da8df76467bcff78672ed79",
+    "runs/ai4_training_20261106/baselines/segformer/seed_73/best.pt": "b3dfa6cd35f258327a731f3d231c59afe741f7181bc1ed0b315129203ea43791",
+    "runs/ai4_training_20261106/baselines/pyramidmamba/seed_73/best.pt": "4c825ce10acff08b89706847a568e7bab71ae10d23952fa56a88449953cf461a",
+    "runs/ai4_context_moe_20261106/seed_73/without_meso/best.pt": "280e40ddd20116c7d023d30342709bc7e8f515bd979bc20e8f695df4532b6e24"
+  },
+  "data": {
+    "data/dynamic_training_v1/train_x.npy": "ed0830017cf1534427fc5abc6d65a787121af595d96a590b29c5389c082fedd6",
+    "data/dynamic_training_v1/train_y.npy": "29a34f6a2e092d2ea6e7debed4e6ed5d82cf9b1ef917da01d02fb1ec2b157fb0",
+    "data/dynamic_training_v1/train_ids.csv": "da7003d58fbe758f188442f65a94fa0980fc2e08486500d7f6ef225bf10c1514",
+    "data/dynamic_training_v1/val_x.npy": "128636898f1c41cd159fca5cd2879c39c95a897b67ae9a78753d3ff86c0baee2",
+    "data/dynamic_training_v1/val_y.npy": "59893c063014ca317cd0c1be78a8241957bf622032238e7377b1b6540b738b6e",
+    "data/dynamic_training_v1/val_ids.csv": "e62e5fdc2da0ae35743fc6673850f269bfd46e033a5217012d5797e76fe29b60",
+    "data/dynamic_training_v1/test_x.npy": "59d41ea0a786907bab0dd81281c9d2d89f5a05777d25b5552647eb08afd11be3",
+    "data/dynamic_training_v1/test_y.npy": "fe6454ca00b0f985f79c41e4c0cd7ef67f86883a95e2df6f7c2d6e28887965b0",
+    "data/dynamic_training_v1/test_ids.csv": "c4a92d76fec29ab43fa847474d081ced5ae358691d083157e3af9ae0ec5a0749",
+    "data/ai4_training_v1/train_x.npy": "c7a3573ca9244f0c5aa6b2d931fc6eea8ca256e1a420a518e1c81e5ecf13b414",
+    "data/ai4_training_v1/train_y.npy": "2b9e84eada68f800e0b87e7e29cf893d26c5626d0ef16aaca11dd8b6e30ec75c",
+    "data/ai4_training_v1/train_ids.csv": "4954802a7e33e289cf2bdb12e914ae143a3fb50fd7bc60a007ed45951805a192",
+    "data/ai4_training_v1/val_x.npy": "c90f7487ee5ad99c855647ed9873d57c0ae84eac52a68b4c077afd344cef1bf6",
+    "data/ai4_training_v1/val_y.npy": "34d53c668aa2fa5ab3692bb4322de53470d7df46a7d8e75c0bf9a9556d9b7c23",
+    "data/ai4_training_v1/val_ids.csv": "443bb375334f22a53640294f91296add1cb876aa045db00f8fba9441d98aa8f7",
+    "data/ai4_training_v1/test_x.npy": "e349205523d2d92cae8335fa21a2eb158eb310eb88889e1525ce7a0eb641cae9",
+    "data/ai4_training_v1/test_y.npy": "d76dd9bbe78dcbde1358b21a3c6c66e82b378e397b09f02cc599080a14c10e68",
+    "data/ai4_training_v1/test_ids.csv": "ed556faac45890e6aec6692ac20711e84c349e6f59fd2c8391f26ad24c1ace08"
+  },
+  "sources": {
+    "scripts/revision_eval_20261128.py": "34ed26a365fbc8c2daa1f17c16c22de939491d54b51cafa6cfc7278ab473dcc4",
+    "code/agripsmnet/flair_moe.py": "f6066aa0121c4be5fda503faf769a0a1abb72772b0caf9629d9bf82127ad70b0",
+    "code/agripsmnet/data.py": "c9c8365451895f47fcf56c61ef63127d6c56b11113e553f9277b9974f5da125c",
+    "code/agripsmnet/professional_spm.py": "b8f35254eecf3ea71bc22d78412a3fde5bb7b63d226fd54e4c59783d83a260ee"
+  },
+  "primary_unchanged": "AI4-fitted without_meso, D4, marginal top-count, seeds17/42/73. Confirmation last; no selection from additional test scores."
+}

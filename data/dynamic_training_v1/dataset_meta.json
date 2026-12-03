@@ -1,0 +1,30 @@
+{
+  "target": "agriculture",
+  "scale": 4,
+  "training_allowed": true,
+  "purpose": "dynamic_geographic_training",
+  "splits": {
+    "train": {
+      "crops": 1779,
+      "regions": 28,
+      "mixed_cells": 49457,
+      "crops_with_mixed": 468
+    },
+    "val": {
+      "crops": 394,
+      "regions": 8,
+      "mixed_cells": 4237,
+      "crops_with_mixed": 49
+    },
+    "test": {
+      "crops": 512,
+      "regions": 8,
+      "mixed_cells": 24154,
+      "crops_with_mixed": 139
+    }
+  },
+  "reference_resolution_m": 3,
+  "coarse_resolution_m": 12,
+  "positive_class": "agriculture band2",
+  "date": "2018-07-01"
+}
