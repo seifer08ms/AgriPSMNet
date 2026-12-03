@@ -1,0 +1,1341 @@
+{
+  "dataset": "Five-Billion-Pixels GF-2",
+  "version": 2,
+  "selection_rule": "Use the complete 150-scene author listing. Group buffered RPC footprint envelopes into connected components. Exclude every component intersecting the six prior-pilot scenes. From components with no previously prepared train/validation labels, assign the 12 lowest SHA256(agripsmnet-fbp-rpc-confirmation-v2:+group) to confirmation. From all remaining eligible components assign the eight lowest SHA256(agripsmnet-fbp-rpc-validation-v2:+group) to validation; all others to training.",
+  "source_geography_sha256": "1efb2cb7382f93055461cff422fb2a7bba035a51561200ba7ae16f44eff2b22c",
+  "source_listing_sha256": "dfdf55191d447eab1a885f38186a01cad64650336ba568875d6fb7425c05a126",
+  "splits": {
+    "train": [
+      {
+        "name": "GF2_PMS1__L1A0000708367-MSS1.tif",
+        "image_id": "1zwfbBi9dxAJRr08C152w56QCPEv_q1iI",
+        "label_name": "GF2_PMS1__L1A0000708367-MSS1_24label.png",
+        "label_id": "1Z9FEUTc9Q9nc4Wh1YX9TD1MOJ3BJAqfe",
+        "rpc_name": "GF2_PMS1__L1A0000708367-MSS1.rpb",
+        "rpc_id": "1gcxks0Iy8vtwOoNkDXU6VXSkwN07xkyq",
+        "region": "GF2_PMS1__L1A0000708367-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "e1d8a2648e7526d28ae63aebb2a8063d98a908dc96643de5883991be4620d709"
+      },
+      {
+        "name": "GF2_PMS1__L1A0000962382-MSS1.tif",
+        "image_id": "1zzWyMysEu76k0uj3LDxChsDpd0yNVE_Y",
+        "label_name": "GF2_PMS1__L1A0000962382-MSS1_24label.png",
+        "label_id": "1Z0dDwSCS4ULE7Db6EkdvNbNDf95MQQch",
+        "rpc_name": "GF2_PMS1__L1A0000962382-MSS1.rpb",
+        "rpc_id": "1gbxLdEOMFqWl2nWmy0KD-95vbe8DbCNE",
+        "region": "GF2_PMS1__L1A0000962382-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "151b4198470c19a7e87a3050078ca0c6b5d6d6b3894b09b3a472e6d83e5beee9"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "image_id": "1-2rYDQrYAxFxWFTo6E3dH8YKqVDoUef2",
+        "label_name": "GF2_PMS1__L1A0001037899-MSS1_24label.png",
+        "label_id": "1YlFxvnDRtBdB5TIx_eSfAPVgeAXovf0C",
+        "rpc_name": "GF2_PMS1__L1A0001037899-MSS1.rpb",
+        "rpc_id": "1gMg4gVv1SAXsos2KzDzuHy1veh8VBy69",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "492f4c7566991cf27f8fce46ac4227cd3139320777bcd611897dc0fef7f3dc70"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001491417-MSS1.tif",
+        "image_id": "10Sc-zKk_25qqbUbm7OMXr7Jp5Y2LGp7Q",
+        "label_name": "GF2_PMS1__L1A0001491417-MSS1_24label.png",
+        "label_id": "1ag_v4fYpVUotZzRDrWv7zahjaV0Mc99D",
+        "rpc_name": "GF2_PMS1__L1A0001491417-MSS1.rpb",
+        "rpc_id": "1ifn-Wux_UbkDlPVJ9wH_Z19fbEUhyzMD",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "aa1489095d3c2e58e7dbc1a673df03546c0bee49e53cf551680615aef3dfac7a"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001537716-MSS1.tif",
+        "image_id": "10q-zxZ5x1H3C4Rz4kCZQXTfSNhh-AXVq",
+        "label_name": "GF2_PMS1__L1A0001537716-MSS1_24label.png",
+        "label_id": "1aDdsmYOKrrk3NFcAsWYQIea_NTOPuJW8",
+        "rpc_name": "GF2_PMS1__L1A0001537716-MSS1.rpb",
+        "rpc_id": "1iXXp8BG2D_FH_G0XqyQbYstkYhvMhurW",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "93d65a933bb810b6fff20c7cdcce34f5b9dbdbc0e9b01a4e1c995fba396fd105"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001793003-MSS1.tif",
+        "image_id": "11hLip_x0X1uUj0s5bhCpvnwf6CJ9j6OR",
+        "label_name": "GF2_PMS1__L1A0001793003-MSS1_24label.png",
+        "label_id": "1awM7WM7yhd_oEHHuF2T1OgkvecgV3VJY",
+        "rpc_name": "GF2_PMS1__L1A0001793003-MSS1.rpb",
+        "rpc_id": "1iwUKygV_nFklnVp1VBa9yl3jUzrzfQwJ",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "ce7b48965a7940c7e2358c3a149ffb189c8de8a4c8b5cc09b26f7cfbab52c063"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001035795-MSS2.tif",
+        "image_id": "13VCYF9LKsLCBkpKk6e9uNuJm63snH4zf",
+        "label_name": "GF2_PMS2__L1A0001035795-MSS2_24label.png",
+        "label_id": "1d3BvdzE1I6IheBaDaiYyUK57kKcZ3xoP",
+        "rpc_name": "GF2_PMS2__L1A0001035795-MSS2.rpb",
+        "rpc_id": "1kwzYsESwELHkcNGMIMz7tmo7Rfds2Lzx",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "98afbbac0feeebab32f80cc9d7cb2546aab9171a86ef3e1416bc82106818a08a"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001246644-MSS2.tif",
+        "image_id": "13n_AKH5-ja3jKP0ZK3HWGdeeG-KqgBTL",
+        "label_name": "GF2_PMS2__L1A0001246644-MSS2_24label.png",
+        "label_id": "1dpe5vmZ4D7a-JWIem3hYLwWnUyeiX9ET",
+        "rpc_name": "GF2_PMS2__L1A0001246644-MSS2.rpb",
+        "rpc_id": "1mG-XPbLLLCwPpNxAcrOFurGQarBJDUy6",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "366ca73dde986c69722b0fecf564cfe4e919c162f278dee676b0e7ac7786db0a"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001246645-MSS2.tif",
+        "image_id": "13n_BojFz8OolRgdHCF7jro4_Tycxy4JJ",
+        "label_name": "GF2_PMS2__L1A0001246645-MSS2_24label.png",
+        "label_id": "1dkIVWkVtUfj4-SvDzPtJnwmoZEE_fYDZ",
+        "rpc_name": "GF2_PMS2__L1A0001246645-MSS2.rpb",
+        "rpc_id": "1mEX5NWcS227YUIxdCoeUVlKRP-bcYPqK",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "81e3e25919223c7e59922f3af15f8a37f15832770ccb26bd380080672ec6a9e9"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001416140-MSS2.tif",
+        "image_id": "15FkFL_zk06ZgSfX-te_dZtJd4PDk_OZY",
+        "label_name": "GF2_PMS2__L1A0001416140-MSS2_24label.png",
+        "label_id": "1eOvnWJ7vQNJkZiLBl09aY9EygVABPAtb",
+        "rpc_name": "GF2_PMS2__L1A0001416140-MSS2.rpb",
+        "rpc_id": "1n81FcQ1vvIr8tLPo5kkEU7l7tcPensvN",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "f04865ec2f25441533aa6657b8f326e63f0d96ebfaaaddb7ae457a5e00dc84f3"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001448894-MSS2.tif",
+        "image_id": "15GX4cerLhUFJSqlP91iHsgoR_YPryypb",
+        "label_name": "GF2_PMS2__L1A0001448894-MSS2_24label.png",
+        "label_id": "1eHrv5DZwJnPXv0PVSFJWCc5I1iRrG7kX",
+        "rpc_name": "GF2_PMS2__L1A0001448894-MSS2.rpb",
+        "rpc_id": "1n1Ugtotx0IROj-7-7Mm8SF_pfHW6bggm",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "c93347c02baac270aa49c3dfa77fd01be48c722d84669f54d1e0f6c7ace0e2e0"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001490885-MSS2.tif",
+        "image_id": "15lATH0G0GsTM48C-jchPb1jx73rK2CUQ",
+        "label_name": "GF2_PMS2__L1A0001490885-MSS2_24label.png",
+        "label_id": "1eC1CM87zNL10pW62FgYCwhT8QI2v-mSJ",
+        "rpc_name": "GF2_PMS2__L1A0001490885-MSS2.rpb",
+        "rpc_id": "1mdhfba2_9l3iPPbTPzBZXKwMZw1JnLt6",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "ebd3ba9f4d4c5b7b5df4b64c759f9f7fddd59168bc21a439e9e1847bbc355222"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001537636-MSS2.tif",
+        "image_id": "15yfTFl0V3FrZua6WQH-y4cfPl3bhymvs",
+        "label_name": "GF2_PMS2__L1A0001537636-MSS2_24label.png",
+        "label_id": "1e-sPapZTxKclAHqV3XDBDw118kozQU9V",
+        "rpc_name": "GF2_PMS2__L1A0001537636-MSS2.rpb",
+        "rpc_id": "1mZuKUdcZPzrbpfmOZi8_arCX65AHtiKF",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "5ff9dd30f8fb1de32461d762c5f9f92f882a85629912d5096ee1b6bf432dfa77"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001537637-MSS2.tif",
+        "image_id": "160u3vEaV3z2jcaQv10ScTvY81OjzXTPu",
+        "label_name": "GF2_PMS2__L1A0001537637-MSS2_24label.png",
+        "label_id": "1e-CsxK5iR32QFuIsAolXv33oFZCwaXeI",
+        "rpc_name": "GF2_PMS2__L1A0001537637-MSS2.rpb",
+        "rpc_id": "1mYW0gojFpDQ14SpI7bHVf4cuj08hxE7F",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "14d73249a054e6b657d80039d58a39bc14d777e4756347c28051c817d7b19754"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001633212-MSS2.tif",
+        "image_id": "16YF502QNteA9Z-n-cf2h_j-JBYsEC3KV",
+        "label_name": "GF2_PMS2__L1A0001633212-MSS2_24label.png",
+        "label_id": "1emG4qOeMuExmKvQsnk5_hz0dGqDUZmcJ",
+        "rpc_name": "GF2_PMS2__L1A0001633212-MSS2.rpb",
+        "rpc_id": "1o57q68sdLI4PnefleflqTZy8kuc-iUVi",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "d0d66f6903828c460f984289b80e39c49459afcfb98556432d48bce0d7c219f1"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001787564-MSS2.tif",
+        "image_id": "181OX1lT56o6O8dQqzaKTc5bOJMzSB49C",
+        "label_name": "GF2_PMS2__L1A0001787564-MSS2_24label.png",
+        "label_id": "1fqh9ve2eICKBhIXrHfaKv03uHcreZc6u",
+        "rpc_name": "GF2_PMS2__L1A0001787564-MSS2.rpb",
+        "rpc_id": "1odU3BzVDGwMVI6j_DlF7p6lAcJDgr64S",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "16c1b3df3d601cc8d7c5fa9f27a2a7ccda490c589871ffda3fea8b976bd75a2a"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001787577-MSS2.tif",
+        "image_id": "183x6HW5rCBgwzS48I9TspG_ARWRO85-u",
+        "label_name": "GF2_PMS2__L1A0001787577-MSS2_24label.png",
+        "label_id": "1fplONWZRFLBkJcuqNVRoMnWLCcCzNjhN",
+        "rpc_name": "GF2_PMS2__L1A0001787577-MSS2.rpb",
+        "rpc_id": "1ocoev4EUnKjkHkp2leBFG3bYTvG_NxOB",
+        "region": "GF2_PMS1__L1A0001037899-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "f8074edbdb08ba5c9885acc0c8e247188b9d4766dc4756287227264b3864ecdb"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001064469-MSS1.tif",
+        "image_id": "1-A-V3DhfQYTKG0sZA1LZpNzU59SMrbqo",
+        "label_name": "GF2_PMS1__L1A0001064469-MSS1_24label.png",
+        "label_id": "1Yfrcn1LwRhhC-CJYm3yA73vt2HNtpevt",
+        "rpc_name": "GF2_PMS1__L1A0001064469-MSS1.rpb",
+        "rpc_id": "1i1y_qjBofW3JI3NjzSHdCy40QTS1q_LP",
+        "region": "GF2_PMS1__L1A0001064469-MSS1.tif",
+        "prior_role": "val",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "a5fce1fb760413a757e1eda4c8ca1a6720769ff6def9d95babaa3298f8797dfd"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001217916-MSS1.tif",
+        "image_id": "1-dGOe2uOcWE5ZJzcawthO_Gj03q7FYqX",
+        "label_name": "GF2_PMS1__L1A0001217916-MSS1_24label.png",
+        "label_id": "1_1JP5wgFTTyEhAzjjv-ds8vP7msq_DGE",
+        "rpc_name": "GF2_PMS1__L1A0001217916-MSS1.rpb",
+        "rpc_id": "1hlyvyKNori4FcPyqT9t8cKXg-9X-CYVb",
+        "region": "GF2_PMS1__L1A0001217916-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "476185e2cc69b3c49efcb8d75d35e87c3742c53c57b50a3cd32da0e65ba5a9bf"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001432972-MSS1.tif",
+        "image_id": "10JkG5kACFJjxs1Ck8PRHdCfE7gV4De0o",
+        "label_name": "GF2_PMS1__L1A0001432972-MSS1_24label.png",
+        "label_id": "1ZJ8esSae-yRHgWKfIqZPb7W0YQwSn1Dv",
+        "rpc_name": "GF2_PMS1__L1A0001432972-MSS1.rpb",
+        "rpc_id": "1im7TlYuwt0UPj9kbO-fL3bX0sex9kTbB",
+        "region": "GF2_PMS1__L1A0001217916-MSS1.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "6358b69edd950bcc436e06455f8034d5b15d8671ea40f6a02747666a3b09bc73"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001293546-MSS1.tif",
+        "image_id": "1-lSF9Unz60EvyPOj0IhyKEwQ8mNqCPo8",
+        "label_name": "GF2_PMS1__L1A0001293546-MSS1_24label.png",
+        "label_id": "1ZydLGb7J5JPG-er5NfUX6xtiaclUTOHA",
+        "rpc_name": "GF2_PMS1__L1A0001293546-MSS1.rpb",
+        "rpc_id": "1hgQjXbNUyHmFo1kONKVbK4FGtQIAOoM_",
+        "region": "GF2_PMS1__L1A0001293546-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "313750e051aa73cbf8dae389ed1a017fe3e6ad21b8194bc3379e898f69050621"
+      },
+      {
+        "name": "GF2_PMS2__L1A0000607677-MSS2.tif",
+        "image_id": "12931vX8YPrdz8yq4dw3oOt_g3jhY13Bq",
+        "label_name": "GF2_PMS2__L1A0000607677-MSS2_24label.png",
+        "label_id": "1cGPPKhYta2006jNK5P1aSYnRGrB664p6",
+        "rpc_name": "GF2_PMS2__L1A0000607677-MSS2.rpb",
+        "rpc_id": "1kGTOX75IaS8Aw0uNOgQVtXnSG6_7dNhO",
+        "region": "GF2_PMS1__L1A0001293546-MSS1.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "1ddb99295d9f5956ec2066bfade447ba285c795697d3f0ff2e5c4854d336a00d"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001335463-MSS1.tif",
+        "image_id": "1-u3prIXEl0hs_fgGBIX7lpzxruywdUH9",
+        "label_name": "GF2_PMS1__L1A0001335463-MSS1_24label.png",
+        "label_id": "1ZvbU1fUIExvRot0p-Py6DVtVv6GsB_71",
+        "rpc_name": "GF2_PMS1__L1A0001335463-MSS1.rpb",
+        "rpc_id": "1hgEExqczR9hHxzA3MV5gswvxumbmmow-",
+        "region": "GF2_PMS1__L1A0001335463-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "2b32a2c6576c3e3ecc20e1bcae4ea2e0c55f860d2d8458c3c7215ddc07d5bad7"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001348919-MSS1.tif",
+        "image_id": "10-_-YT5626UYm2bzneB38HcRyTHm3NBf",
+        "label_name": "GF2_PMS1__L1A0001348919-MSS1_24label.png",
+        "label_id": "1ZheYcAMld1UDfTOJwkfraNvjKyhTkMk6",
+        "rpc_name": "GF2_PMS1__L1A0001348919-MSS1.rpb",
+        "rpc_id": "1havaBo_AMHZzfzUeiAabSFMzEznQ09pL",
+        "region": "GF2_PMS1__L1A0001348919-MSS1.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "eda126a4025f461c93b95e15e27c90897716f09ba86f2e8e16d744b4145b09ba"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001471230-MSS1.tif",
+        "image_id": "10R3U2ZBEYOPhARLLiIPKWLk6_Tzz2lZZ",
+        "label_name": "GF2_PMS1__L1A0001471230-MSS1_24label.png",
+        "label_id": "1ZGbHWldMZnLZVY7gsNEkJ3J6fIdv5nNZ",
+        "rpc_name": "GF2_PMS1__L1A0001471230-MSS1.rpb",
+        "rpc_id": "1iiMozDAFXTQHzlGCQ4g4SAuZvbNyUmEm",
+        "region": "GF2_PMS1__L1A0001471230-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "ee4338d98ad6eddb68043c155cc68aa170c0cfe192ceef9b68564fa22de5bbb1"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001491423-MSS1.tif",
+        "image_id": "10Yf38gRaTYVmGWLRqKk6wGCUb-hVLhdI",
+        "label_name": "GF2_PMS1__L1A0001491423-MSS1_24label.png",
+        "label_id": "1aemoPZt2jVPkqWARYDESisFdqCsI7BUQ",
+        "rpc_name": "GF2_PMS1__L1A0001491423-MSS1.rpb",
+        "rpc_id": "1ifkAS92aOVB-0YKHkaMYo6ChxhyIatR-",
+        "region": "GF2_PMS1__L1A0001491423-MSS1.tif",
+        "prior_role": "test",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "158b656775db60be631a419dc1a1c005c6f19a2897d8e03d920dd64c4c8b4a59"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001491484-MSS1.tif",
+        "image_id": "10daBXqwA1E3iXIXKULX-A-XgErZhHcph",
+        "label_name": "GF2_PMS1__L1A0001491484-MSS1_24label.png",
+        "label_id": "1acqdtd0f7bmRo4oiQmY5g7R1vclYW2H4",
+        "rpc_name": "GF2_PMS1__L1A0001491484-MSS1.rpb",
+        "rpc_id": "1ia58_Iqqt3u1_RlDa9uLQi2lGphQ-kNn",
+        "region": "GF2_PMS1__L1A0001491484-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "499ddbff8d273f0095a20d35749cb54c898e3ff3efe2204122ef2387bcace0f1"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001553848-MSS1.tif",
+        "image_id": "10rdMVwA2f4wcginpxhNrVQSfPPFhnB2w",
+        "label_name": "GF2_PMS1__L1A0001553848-MSS1_24label.png",
+        "label_id": "1aBiKRyyYKxq91neQrFO7pvwSKqwHyxNV",
+        "rpc_name": "GF2_PMS1__L1A0001553848-MSS1.rpb",
+        "rpc_id": "1iOJsRYtfQXMJXOS76WcKu0q-N2Sp9MR6",
+        "region": "GF2_PMS1__L1A0001553848-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "13890d6983a5b1de9cab692f66356b5f18450a048bb8be3c5df7d1fe6886279d"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001562063-MSS1.tif",
+        "image_id": "10t06_uGLothcsLuQYcp_O0ogeIGuQvE5",
+        "label_name": "GF2_PMS1__L1A0001562063-MSS1_24label.png",
+        "label_id": "1a8cIKAxKdZIHBBsJ3uUHm17b5pjt84H3",
+        "rpc_name": "GF2_PMS1__L1A0001562063-MSS1.rpb",
+        "rpc_id": "1iNd3bJJBxeN6a7L6hpdkzq6p14EadjJI",
+        "region": "GF2_PMS1__L1A0001562063-MSS1.tif",
+        "prior_role": "val",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "f2a117aa2559f9ca53ce3f8909504ff4bb174763476058183ee34bfcc2f93fab"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001625023-MSS1.tif",
+        "image_id": "10tK3IMv6rUtd8j4QhDKbxuRAN8bFcNPm",
+        "label_name": "GF2_PMS1__L1A0001625023-MSS1_24label.png",
+        "label_id": "1a65ypt-NZeCktW6aglxhzT9G2yvjHmeB",
+        "rpc_name": "GF2_PMS1__L1A0001625023-MSS1.rpb",
+        "rpc_id": "1iHcw1YMU3IF7s35vP6BhBOkySXRiJjC-",
+        "region": "GF2_PMS1__L1A0001625023-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "c390a26f5b9f911565552b6bc743ecb608192e42428c0020724cb3489e271980"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001647941-MSS1.tif",
+        "image_id": "10x-fkxYyo7lRD-k_Q8qZ25MC3jz8_OJ4",
+        "label_name": "GF2_PMS1__L1A0001647941-MSS1_24label.png",
+        "label_id": "1_yWp8OMmJlsZwnVOrdduLC4cUAvHAGI4",
+        "rpc_name": "GF2_PMS1__L1A0001647941-MSS1.rpb",
+        "rpc_id": "1iBqccImC2OdnQ11elDTZpvESQryFaVF2",
+        "region": "GF2_PMS1__L1A0001647941-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "5c5c4e2c842d70f77641e2b01518af69753be2a90ea38cdc19e0ca49dfb84345"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001668483-MSS1.tif",
+        "image_id": "10xEZhYXgZS8-uEQNkvBZnCgk95KEHYuE",
+        "label_name": "GF2_PMS1__L1A0001668483-MSS1_24label.png",
+        "label_id": "1_qCJr05I7XnmgpJb4ZK_Ck9S6FAd7EBQ",
+        "rpc_name": "GF2_PMS1__L1A0001668483-MSS1.rpb",
+        "rpc_id": "1i9VEtcS5KXA_AvtOIJWsMYUbO1eJr6Zt",
+        "region": "GF2_PMS1__L1A0001668483-MSS1.tif",
+        "prior_role": "val",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "66612c38d3ec4db3138f113691e4d3dd27799f8e8572276b354b983afc4a0bd4"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001668457-MSS2.tif",
+        "image_id": "16w5Z9KCQ_YGFJKNDcbvLttuS_AwxNhRr",
+        "label_name": "GF2_PMS2__L1A0001668457-MSS2_24label.png",
+        "label_id": "1elaCO7U3H82OtwcNJ_zNBVIbnfhWiKF6",
+        "rpc_name": "GF2_PMS2__L1A0001668457-MSS2.rpb",
+        "rpc_id": "1nzCKPVNt7F5zHcl2t51yKJxEFzw8MvDl",
+        "region": "GF2_PMS1__L1A0001668483-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "df899356a4211102b2d8eba7f2f27d20197c1553dd05471866c528859fd2bd90"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001765570-MSS1.tif",
+        "image_id": "11SPPdHiFnR0JKOq2yqCulqNpj63wOhKf",
+        "label_name": "GF2_PMS1__L1A0001765570-MSS1_24label.png",
+        "label_id": "1bG7sbx6ehVsgshz9mJLtcRECjWQ6tWOS",
+        "rpc_name": "GF2_PMS1__L1A0001765570-MSS1.rpb",
+        "rpc_id": "1jRZENa7SLVkImIxcgU20FcT9Q8TNZgMD",
+        "region": "GF2_PMS1__L1A0001765570-MSS1.tif",
+        "prior_role": "test",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "c9d6d2d30a600d51bbf68630fc82bd5f2bd8303d62ce9d5d9b8e3ded768535ea"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001765572-MSS1.tif",
+        "image_id": "11VwrB8jIwltOGSNfrrjygN5sezyjiW6M",
+        "label_name": "GF2_PMS1__L1A0001765572-MSS1_24label.png",
+        "label_id": "1bC9DVszG_z1t3zVqYENutw0J2gLd9aaW",
+        "rpc_name": "GF2_PMS1__L1A0001765572-MSS1.rpb",
+        "rpc_id": "1j9tXbwSpUgShNgWHX5o929j0pHTPRUwa",
+        "region": "GF2_PMS1__L1A0001765570-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "85ba6fa529134d98b0f32c0e9282d6105560f5838547da02efcd186d0ed18b4f"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001765574-MSS1.tif",
+        "image_id": "11XzNc-q6F_zvBeNLFUMf9o8fCkY_mnmj",
+        "label_name": "GF2_PMS1__L1A0001765574-MSS1_24label.png",
+        "label_id": "1b9zUIXN5xl-OdgVAkjD_Vmo45nAAvm9x",
+        "rpc_name": "GF2_PMS1__L1A0001765574-MSS1.rpb",
+        "rpc_id": "1j6tCENIGbiheUc8UsfGhKljTodf-6Z1c",
+        "region": "GF2_PMS1__L1A0001765570-MSS1.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "336bb810834ac4f068515db1183a6c123e279f0658b7704d8edf32b295ca045a"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001791738-MSS1.tif",
+        "image_id": "11_W5PL1Wf8opeRm3z1W_P0G3TO-rfYgt",
+        "label_name": "GF2_PMS1__L1A0001791738-MSS1_24label.png",
+        "label_id": "1axe8hXJvv0RYvUL7c6oR7q38uWqZVxpS",
+        "rpc_name": "GF2_PMS1__L1A0001791738-MSS1.rpb",
+        "rpc_id": "1iy0za_NYBGE6rBZK3pMGzOcZLKYb0i4y",
+        "region": "GF2_PMS1__L1A0001791738-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "61eba4243954ad014ad54080922899b875b9c2fc9e68dbda29f29ba3463f769c"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001792971-MSS1.tif",
+        "image_id": "11e2gcuVf-GXn6Fy9GMHmhmS8PwG6LXM1",
+        "label_name": "GF2_PMS1__L1A0001792971-MSS1_24label.png",
+        "label_id": "1awUmSol7hsnNGxes1bkB3hmUMH26403j",
+        "rpc_name": "GF2_PMS1__L1A0001792971-MSS1.rpb",
+        "rpc_id": "1iwpSrowG3G8vGxRQhqCDfEXjzgJakPMw",
+        "region": "GF2_PMS1__L1A0001792971-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "b5956e2914aaeb461556b66d7fd083f45a6d079b4918d7290970e3e680ecf765"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001787080-MSS2.tif",
+        "image_id": "17sfp6AIx6DJ8Yle9sXIcL3YH8jluEz2L",
+        "label_name": "GF2_PMS2__L1A0001787080-MSS2_24label.png",
+        "label_id": "1g0F3IKeEc51kCTeFP5tBkLG2wJBlkWT2",
+        "rpc_name": "GF2_PMS2__L1A0001787080-MSS2.rpb",
+        "rpc_id": "1oiQR3LNaCBwhfaI5EbhTxL1l3CM1tZPT",
+        "region": "GF2_PMS1__L1A0001792971-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "e4c7792102ce1acab60e6d01da9d14d8643df6874c490f88d17e432d0ca25d01"
+      },
+      {
+        "name": "GF2_PMS2__L1A0000607681-MSS2.tif",
+        "image_id": "12C-MhYN8_BxlPjSuHUkFKfBUdN3nIpIQ",
+        "label_name": "GF2_PMS2__L1A0000607681-MSS2_24label.png",
+        "label_id": "1cFX0XGcrFcOoCSjEkPkfUzpoUp4LYGpw",
+        "rpc_name": "GF2_PMS2__L1A0000607681-MSS2.rpb",
+        "rpc_id": "1kF_GpbX4xeEVoINdpJe-AzRoTP5x6jBf",
+        "region": "GF2_PMS2__L1A0000607681-MSS2.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "92e6c70ce68a7a7cd8582194a165f2ee7d524c369d0eb77a1e4cd6b92bc439f3"
+      },
+      {
+        "name": "GF2_PMS2__L1A0000635115-MSS2.tif",
+        "image_id": "12FU62F-4y-XyFXDuYqvOUPsZJ37r5Abx",
+        "label_name": "GF2_PMS2__L1A0000635115-MSS2_24label.png",
+        "label_id": "1c8NlOXfbOn_aPrWrnxN405ky0F_NUg1e",
+        "rpc_name": "GF2_PMS2__L1A0000635115-MSS2.rpb",
+        "rpc_id": "1kCbajjcftn672qh1Hy9CiOUbvZWouM03",
+        "region": "GF2_PMS2__L1A0000635115-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "4c597973e9c8f02eec6ac85ac5072af796e8bde4f6c875b4c6df3c7b80832114"
+      },
+      {
+        "name": "GF2_PMS2__L1A0000736601-MSS2.tif",
+        "image_id": "12WkSHcdNkFmeibfvAi417oQkpfzt57Ux",
+        "label_name": "GF2_PMS2__L1A0000736601-MSS2_24label.png",
+        "label_id": "1be4UZ-RoMeywwj9ggiGp8YN2sbSOVPtT",
+        "rpc_name": "GF2_PMS2__L1A0000736601-MSS2.rpb",
+        "rpc_id": "1k6ZYLbxGwJ-Km5J6T4Y8EfaerKnF05Ym",
+        "region": "GF2_PMS2__L1A0000736601-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "1489254851aee6416f5deba48e6d65cd5d0ec382cfba3d7b90e30ea55a3e25f6"
+      },
+      {
+        "name": "GF2_PMS2__L1A0000788763-MSS2.tif",
+        "image_id": "12Zj8KN2wZzkreVwpGRfknFzosJza0qcf",
+        "label_name": "GF2_PMS2__L1A0000788763-MSS2_24label.png",
+        "label_id": "1bbc9aD4TQtrlOObfqN0NA8EBHVdc_7Wl",
+        "rpc_name": "GF2_PMS2__L1A0000788763-MSS2.rpb",
+        "rpc_id": "1k4Fpxm_N7Ay6iTOkO7mVdPbfY1I-OdMS",
+        "region": "GF2_PMS2__L1A0000788763-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "0abd26a274472374225574282b47fd8eb87dbcd35569ec953a94322b7d967072"
+      },
+      {
+        "name": "GF2_PMS2__L1A0000851345-MSS2.tif",
+        "image_id": "12_cbiEF2KeMIaks5qCGevcHdQAL1oFV-",
+        "label_name": "GF2_PMS2__L1A0000851345-MSS2_24label.png",
+        "label_id": "1b_84jCjbEzdNYTt-04h4X5p3u4xB4WXw",
+        "rpc_name": "GF2_PMS2__L1A0000851345-MSS2.rpb",
+        "rpc_id": "1jypuOlSVwYwMMpIuuY0Y48TYVbR78cfG",
+        "region": "GF2_PMS2__L1A0000851345-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "3a4990407076c2f810587b44722e1f181745f2fce36f842fca34213e8b020b11"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001206072-MSS2.tif",
+        "image_id": "13lgu-UL9HOtlEV_49dzIFLA5D6MRg1BR",
+        "label_name": "GF2_PMS2__L1A0001206072-MSS2_24label.png",
+        "label_id": "1dqQHrs2YtE9JN9bQYQE2smfKk8SeVYxk",
+        "rpc_name": "GF2_PMS2__L1A0001206072-MSS2.rpb",
+        "rpc_id": "1mOGwRYJIk7dAzNTfH_5yTpG95AeCgH2U",
+        "region": "GF2_PMS2__L1A0001206072-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "3c5cfb9033533ebdf8062fc3ca47b5e86b5a7ea761c20dcd1918593a71598815"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001378491-MSS2.tif",
+        "image_id": "14_cRLDQgDh6LblYrQP1echeFQx00PMJs",
+        "label_name": "GF2_PMS2__L1A0001378491-MSS2_24label.png",
+        "label_id": "1dYJE0q-h9NDMOQXeHHTnyS8cKmp_WzTb",
+        "rpc_name": "GF2_PMS2__L1A0001378491-MSS2.rpb",
+        "rpc_id": "1lajDtz35nSNqoMTwfJt8YB0n_4UR59A8",
+        "region": "GF2_PMS2__L1A0001378491-MSS2.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "ed5098802a6a6a74f06dcd98bf6294fe0e89378993da94c5c7609a80b20ea022"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001378501-MSS2.tif",
+        "image_id": "14at6PcsmxHrtOesiqkgwWfl_5yAfyen5",
+        "label_name": "GF2_PMS2__L1A0001378501-MSS2_24label.png",
+        "label_id": "1dTa7tLJN4GYly7eP2-PbR26yVgB3lyTM",
+        "rpc_name": "GF2_PMS2__L1A0001378501-MSS2.rpb",
+        "rpc_id": "1lRXdwwPHs9uB3d50LxXslUiDEWcwRKmh",
+        "region": "GF2_PMS2__L1A0001378491-MSS2.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "3617a961c5b69b2364cc1811e1ca3a96a4ec39655f063042255b3a584c30d0ff"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001389317-MSS2.tif",
+        "image_id": "14sGS8epF8PFRuCs3z1zGUHh1FVahAv-c",
+        "label_name": "GF2_PMS2__L1A0001389317-MSS2_24label.png",
+        "label_id": "1dQpIKtg0_tNqvXHUTUgYOaU_bNt_R38y",
+        "rpc_name": "GF2_PMS2__L1A0001389317-MSS2.rpb",
+        "rpc_id": "1lR-Rwm0x8Q_lCeC0L53lM-1hPDPKqD0T",
+        "region": "GF2_PMS2__L1A0001389317-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "768bda6f1d0f3ddce7055331e23eff7c76ce67e033c16ccb4368abb4bc89a0f2"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001416129-MSS2.tif",
+        "image_id": "15EwAlvcsB_LnCr7c9cTwyWJ7gRdMBzZs",
+        "label_name": "GF2_PMS2__L1A0001416129-MSS2_24label.png",
+        "label_id": "1ePIvny_HKkcPvnIO-_4j36Pa-oX38lw9",
+        "rpc_name": "GF2_PMS2__L1A0001416129-MSS2.rpb",
+        "rpc_id": "1n8t1MWIS2piW8y3IIulO3vyFwPXuVV33",
+        "region": "GF2_PMS2__L1A0001416129-MSS2.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "5413a0cab84d87c6002085358a3f9278831ceaeeef3e65c822c8f6f5bdfa6586"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001433318-MSS2.tif",
+        "image_id": "15G0wXgrqVQwjVgC_jysyTODVTgV6AjOo",
+        "label_name": "GF2_PMS2__L1A0001433318-MSS2_24label.png",
+        "label_id": "1eKMiJIPkpV6KupkOpabcu-kOw2hCop3Q",
+        "rpc_name": "GF2_PMS2__L1A0001433318-MSS2.rpb",
+        "rpc_id": "1n3g7zhoXtYwamwKVMKlMYxtHiogJVX90",
+        "region": "GF2_PMS2__L1A0001433318-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "ceffe27ee9e4697b5c4f6191747960dd225c6eae657ed90b03baaa636b45b5c1"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001471436-MSS2.tif",
+        "image_id": "15aTJqLnNVFUzAEbHkLzt5lltcLj_03pY",
+        "label_name": "GF2_PMS2__L1A0001471436-MSS2_24label.png",
+        "label_id": "1eC2IcHW95ot9I_50FPTgTf1_eha3seMk",
+        "rpc_name": "GF2_PMS2__L1A0001471436-MSS2.rpb",
+        "rpc_id": "1mmDFgQ5WH_9dYkWRqNU3TrH5zsrtzL-h",
+        "region": "GF2_PMS2__L1A0001471436-MSS2.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "2e81239e4f8b40aefdb9ef6f8368004f058977c57d5e86a8b7e3dd0912f0b708"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001573999-MSS2.tif",
+        "image_id": "16Q3C2-0Fn3JnvdaNapb0e0BOU9mhg2p7",
+        "label_name": "GF2_PMS2__L1A0001573999-MSS2_24label.png",
+        "label_id": "1fNYjTNYiG2Vi4lTiK8RJVZDvcxLw8fOX",
+        "rpc_name": "GF2_PMS2__L1A0001573999-MSS2.rpb",
+        "rpc_id": "1oAm-gGjn1pSZfqUAozi4qwB5CaLddps1",
+        "region": "GF2_PMS2__L1A0001573999-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "dd90142da73a748a3e3cce26d24340151a49fa377f7f76ddd0c416226b4536d7"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001574001-MSS2.tif",
+        "image_id": "16SLtWFp_WmiWUy5gA9xfCuE1jV6mKVOw",
+        "label_name": "GF2_PMS2__L1A0001574001-MSS2_24label.png",
+        "label_id": "1fBIxwjGvsxGKeAizG1p3c--x_-1hRSh8",
+        "rpc_name": "GF2_PMS2__L1A0001574001-MSS2.rpb",
+        "rpc_id": "1o9SKfaWmy9LY6_rx-X245WmE92EQ1nkf",
+        "region": "GF2_PMS2__L1A0001573999-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "e9ddc042197b908e5c69f1381f5d43302fe72ebce4ccaf162c43387659512df5"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001591676-MSS2.tif",
+        "image_id": "16WmixkS2lJCDCW_g3uQA6bDbtFZUHeDB",
+        "label_name": "GF2_PMS2__L1A0001591676-MSS2_24label.png",
+        "label_id": "1epL_H0hQsHm-R7JGwbtsdy05Q5cJOitS",
+        "rpc_name": "GF2_PMS2__L1A0001591676-MSS2.rpb",
+        "rpc_id": "1o6FNWBBoOROzgxW7j9w1zaxY_FMTIWQt",
+        "region": "GF2_PMS2__L1A0001591676-MSS2.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "38c1eb074fe24598a9ec6918ee9be80b5ab965f82fbf62acca98b6f4de3f20a1"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001757320-MSS2.tif",
+        "image_id": "17_q6QeifvkzC4Lh07m-jM-XeeOzm1kYb",
+        "label_name": "GF2_PMS2__L1A0001757320-MSS2_24label.png",
+        "label_id": "1gBfDfAbTK7UHt5uH9u1-VEc0_g1aES-z",
+        "rpc_name": "GF2_PMS2__L1A0001757320-MSS2.rpb",
+        "rpc_id": "1on-j-DtJu3pkYmjn-F-9wCaikzHzJA77",
+        "region": "GF2_PMS2__L1A0001757320-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "300bb0366723b6cf101d0c25239d0aa18c04cc702edb94411d35b54b1d8216f4"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001787089-MSS2.tif",
+        "image_id": "17yS3JU9XrIPMlfIYVCDP_B-dIHkz4zvo",
+        "label_name": "GF2_PMS2__L1A0001787089-MSS2_24label.png",
+        "label_id": "1fxIMeCLrZJCZVBC70JOXpcK7bvXIU6qi",
+        "rpc_name": "GF2_PMS2__L1A0001787089-MSS2.rpb",
+        "rpc_id": "1oeEMfAyHQGCPmkUNFs2COkauUM406m-j",
+        "region": "GF2_PMS2__L1A0001787089-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "bc972cd574410cac6e93ae901c4ebf4894e53853081a47390cb2e8a658ec03c8"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001799010-MSS2.tif",
+        "image_id": "186X9s0kK0KdD3HIRK5sXlJJVASdJ0WwM",
+        "label_name": "GF2_PMS2__L1A0001799010-MSS2_24label.png",
+        "label_id": "1ffED7jfSdxUR5Ohk88WgIxfjQJeZDgxA",
+        "rpc_name": "GF2_PMS2__L1A0001799010-MSS2.rpb",
+        "rpc_id": "1oR90VSxjXoOIbyuUljNYhvLB7Uz9subX",
+        "region": "GF2_PMS2__L1A0001799010-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "2d55cf7d4b73867cb7702dd0a156bbdb6f03e64fb60f271ec415ad9cf5c1927d"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001824765-MSS2.tif",
+        "image_id": "18Cc7ZImf2sLwaNLOk82uRSd_PeaazJCv",
+        "label_name": "GF2_PMS2__L1A0001824765-MSS2_24label.png",
+        "label_id": "1fZ4Y3zocftpizEuukjehgeZIt8rvM1XS",
+        "rpc_name": "GF2_PMS2__L1A0001824765-MSS2.rpb",
+        "rpc_id": "1oHunS8xvt5mWZZz6LZpA3JMaiau-hlJs",
+        "region": "GF2_PMS2__L1A0001824765-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "4aece08aa96144873e9a1bd4efc26b665ed6f80b449ab7ee3fe1d2c6edb191f1"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001838560-MSS2.tif",
+        "image_id": "18FeHJgTn5UgoDyL99kjVSI3gMbIduqqN",
+        "label_name": "GF2_PMS2__L1A0001838560-MSS2_24label.png",
+        "label_id": "1h1SqKECdf3h_8PfTcsYhWHeOoDe6CW6-",
+        "rpc_name": "GF2_PMS2__L1A0001838560-MSS2.rpb",
+        "rpc_id": "1pFxVVipZhGCSMVY0jawtAMPI5WuIyg4_",
+        "region": "GF2_PMS2__L1A0001838560-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "1fe6eb40eaf3931706ae7ab4341316d9f198d8f4c92c8050cbb8b759b8296ab0"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001886305-MSS2.tif",
+        "image_id": "18H3_UJ0dEElnUZBkA-Rtb0ziS0H-MWtm",
+        "label_name": "GF2_PMS2__L1A0001886305-MSS2_24label.png",
+        "label_id": "1gsikPJv5x9AWnX33Zz_Re7a34y8aVyL7",
+        "rpc_name": "GF2_PMS2__L1A0001886305-MSS2.rpb",
+        "rpc_id": "1pCvQPp0sEZo6n7oUv9wkBY1ABArNAYM3",
+        "region": "GF2_PMS2__L1A0001886305-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "e82aab2697543301cd135c2de8dc39f41f798e84735a757ed58e27e7544d10b7"
+      }
+    ],
+    "val": [
+      {
+        "name": "GF2_PMS1__L1A0000575925-MSS1.tif",
+        "image_id": "1zhQQ8ErtHGqM6088dHzFNchKQp38uBXC",
+        "label_name": "GF2_PMS1__L1A0000575925-MSS1_24label.png",
+        "label_id": "1ZEysgvi4Qw_y_NVN52hepYJ9bPrIJ8Wm",
+        "rpc_name": "GF2_PMS1__L1A0000575925-MSS1.rpb",
+        "rpc_id": "1gnePJUBhtFpJrn1RTaV_fxk6g9zZKDC9",
+        "region": "GF2_PMS1__L1A0000575925-MSS1.tif",
+        "prior_role": "train",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "293e0065269094a079da7a451c0db12b8ba7d598cc6b363eea941195b4233631"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001094941-MSS1.tif",
+        "image_id": "1-AwHg9Wsv6QzBEXp9r9BKGLCFjwA0UfZ",
+        "label_name": "GF2_PMS1__L1A0001094941-MSS1_24label.png",
+        "label_id": "1YYe5mWxbhdnAgaL-gInXtke2M8MUlmz5",
+        "rpc_name": "GF2_PMS1__L1A0001094941-MSS1.rpb",
+        "rpc_id": "1i0OYXg7dK6dG_HUzUXg4fleX7k6DHhrX",
+        "region": "GF2_PMS1__L1A0001094941-MSS1.tif",
+        "prior_role": "test",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "1d6d7956d30eb48480f56ee33f869faf6be0d3cc4b4d42089cf1c4ec9a5b3444"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001169100-MSS1.tif",
+        "image_id": "1-awguh4k1x98eKSDvg9xlM2eBh0f2sYz",
+        "label_name": "GF2_PMS1__L1A0001169100-MSS1_24label.png",
+        "label_id": "1_3QgxoPSQKRxlZzv2WaXwpLKOwSrbHnj",
+        "rpc_name": "GF2_PMS1__L1A0001169100-MSS1.rpb",
+        "rpc_id": "1ho6Zo_EngvQju0CLeFihzTT9x_J4L2pp",
+        "region": "GF2_PMS1__L1A0001169100-MSS1.tif",
+        "prior_role": "test",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "6ed9bfb79b347d906fc698c67c7f0a6fb1cd601725410d286494bfba41344dce"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001734328-MSS1.tif",
+        "image_id": "11FUMyh29cIP7bLiHYy52VVlC2QQnTo8Z",
+        "label_name": "GF2_PMS1__L1A0001734328-MSS1_24label.png",
+        "label_id": "1bMyzlrPcUCV-BA4fJm7fzjniU8JREDGj",
+        "rpc_name": "GF2_PMS1__L1A0001734328-MSS1.rpb",
+        "rpc_id": "1jm4TEOd9dZHHw0G-i3S7CIaHTE9vhi6W",
+        "region": "GF2_PMS1__L1A0001734328-MSS1.tif",
+        "prior_role": "val",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "a1bdd38fcf0bdd5baaa4a92752b5e28bba44809d2055a081342743c0946fe38f"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001140983-MSS2.tif",
+        "image_id": "13jt9BAzDUgAkANwYFE6ReAu80dTdX-eO",
+        "label_name": "GF2_PMS2__L1A0001140983-MSS2_24label.png",
+        "label_id": "1cOB9BtlEKGrJvTKshvcVggo8Wg-Iu0gD",
+        "rpc_name": "GF2_PMS2__L1A0001140983-MSS2.rpb",
+        "rpc_id": "1mTDAvVlMaSOZE_tYOfUshydqgV8D4mi5",
+        "region": "GF2_PMS2__L1A0001140983-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "fd1628e422b4de727d1363ecbf0e19a85608bcbea7d3b4679c1c7fdf2cb4235d"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001167480-MSS2.tif",
+        "image_id": "13kBGrRkCykYudaLtMaWUgPSwfUrUUI4G",
+        "label_name": "GF2_PMS2__L1A0001167480-MSS2_24label.png",
+        "label_id": "1dqYKUXxUZ8cYrSUZ2cNOz1RmaGwXR1f2",
+        "rpc_name": "GF2_PMS2__L1A0001167480-MSS2.rpb",
+        "rpc_id": "1mRLRJHi1vdb3q14ImWQu5smut-fcUWuO",
+        "region": "GF2_PMS2__L1A0001167480-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "f19dda4f3a15ac4f6e408c434ef686f3b6cd68def526b0ff5b23cb23506cf1e9"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001746797-MSS2.tif",
+        "image_id": "17MWmab7MCO7d2hzAvq5B-EfzP4BtHmEq",
+        "label_name": "GF2_PMS2__L1A0001746797-MSS2_24label.png",
+        "label_id": "1gIsIdjDe3gFwqgioWeKAfvJ6anagN75e",
+        "rpc_name": "GF2_PMS2__L1A0001746797-MSS2.rpb",
+        "rpc_id": "1ovhX8EI0rzCIHW3pL6sUlxYuPCqllvop",
+        "region": "GF2_PMS2__L1A0001746797-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "9ec354225d2bfe11f30ee22fcd4fdffd6dea444f3d91bb35ae187f3297edca2e"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001876775-MSS2.tif",
+        "image_id": "18H0l_MeWuCaddb5X_6gLJG7S5Aps-mIT",
+        "label_name": "GF2_PMS2__L1A0001876775-MSS2_24label.png",
+        "label_id": "1gskwzTxXqctLvYhdOaUQl3VHDAtHvFPN",
+        "rpc_name": "GF2_PMS2__L1A0001876775-MSS2.rpb",
+        "rpc_id": "1pEyEBWe7iqWKhicyWogOyXN9dWAOc9wj",
+        "region": "GF2_PMS2__L1A0001876775-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "04e3bae0dcc8118847fd93be6c9a73ca2f370d7d8e654fa7c8b75f858d7614e1"
+      }
+    ],
+    "confirmation": [
+      {
+        "name": "GF2_PMS1__L1A0001290139-MSS1.tif",
+        "image_id": "1-l7MDsqhoHiekritjeVFWf0FcNNKt2M_",
+        "label_name": "GF2_PMS1__L1A0001290139-MSS1_24label.png",
+        "label_id": "1_-fdTi4XfAczSxjSbcFOJ3hxahncMCCP",
+        "rpc_name": "GF2_PMS1__L1A0001290139-MSS1.rpb",
+        "rpc_id": "1hjDoJGYGM0fvOMFabko61alzv5oyqHgY",
+        "region": "GF2_PMS1__L1A0001290139-MSS1.tif",
+        "prior_role": "test",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "fa60503cd5c207313235bc2dcfc3bab5d53e7b641488a79a6b9254e2a756f7c8"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001821711-MSS1.tif",
+        "image_id": "11n_tkUgucZ5pfadjSC0k6bzci_JBuIIQ",
+        "label_name": "GF2_PMS1__L1A0001821711-MSS1_24label.png",
+        "label_id": "1as7lk2RPx-LTX7aOWdI5a1XzRM2MvBTi",
+        "rpc_name": "GF2_PMS1__L1A0001821711-MSS1.rpb",
+        "rpc_id": "1kk98V70SNfl2aD7n9YfbD1kwgHKyVOUH",
+        "region": "GF2_PMS1__L1A0001821711-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "8b7395f3fd821ca96c379c9e3bd6e30aaceefa58328338bdb92b1b375bb4e1e2"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001821754-MSS2.tif",
+        "image_id": "18Bnwd_d5zRiE-1xofah52iqgndUXImJI",
+        "label_name": "GF2_PMS2__L1A0001821754-MSS2_24label.png",
+        "label_id": "1fZlr6yfMEFAy2PkHEaq2Fo9eokzTW6VE",
+        "rpc_name": "GF2_PMS2__L1A0001821754-MSS2.rpb",
+        "rpc_id": "1oQkE6Gw20WzsYjQa4lu-z_v-I6uO-EmM",
+        "region": "GF2_PMS1__L1A0001821711-MSS1.tif",
+        "prior_role": "official_test_unseen",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "d83a97c109e9ba225ed5ba9b58d5ec935e5d392369624648f9c3129073fa2d54"
+      },
+      {
+        "name": "GF2_PMS1__L1A0001910522-MSS1.tif",
+        "image_id": "11q777xMbP4hAkM7cGJjU_zqZ3RIOT624",
+        "label_name": "GF2_PMS1__L1A0001910522-MSS1_24label.png",
+        "label_id": "1aky1yn98BY-83jxVhPjYipXdz-pLfSKr",
+        "rpc_name": "GF2_PMS1__L1A0001910522-MSS1.rpb",
+        "rpc_id": "1kjlavY2sVw2H6JWBqS5vbB-sb_TugShk",
+        "region": "GF2_PMS1__L1A0001910522-MSS1.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "1c83d508eb955c38feb161019158803a60fe5c6c213c37c4c015695850aed0e9"
+      },
+      {
+        "name": "GF2_PMS2__L1A0000789259-MSS2.tif",
+        "image_id": "12_I-yutv1HAaYdEDEEVPDxl5_CFFW3__",
+        "label_name": "GF2_PMS2__L1A0000789259-MSS2_24label.png",
+        "label_id": "1baBCZLenLcgelbjnPVibQjkPW9cGy1Lr",
+        "rpc_name": "GF2_PMS2__L1A0000789259-MSS2.rpb",
+        "rpc_id": "1k-z8dGLnhIOZB9C3fSTiBpEk7oQOqTZF",
+        "region": "GF2_PMS2__L1A0000789259-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "2d5bcf432b44dd7fbe7f0405a4348fb9f90e4077b612bc24234d196257012393"
+      },
+      {
+        "name": "GF2_PMS2__L1A0000948183-MSS2.tif",
+        "image_id": "12q7nY7S8JaGv0KproUPgm9pxthizG7Xq",
+        "label_name": "GF2_PMS2__L1A0000948183-MSS2_24label.png",
+        "label_id": "1bWvINpkL9_YV2QM5PO6r8NrKOyJmFr1L",
+        "rpc_name": "GF2_PMS2__L1A0000948183-MSS2.rpb",
+        "rpc_id": "1lGIgQ3DHybzmn2kUWyxw_-seAAUapZAt",
+        "region": "GF2_PMS2__L1A0000948183-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "2f8a94e33c73e1eabe9d10c38c0d0d139b7a92febb698f8395a9968f0558c2ff"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001092725-MSS2.tif",
+        "image_id": "13YvYG_W6VZBNgGfdrBGVVBiLQA0YuW4i",
+        "label_name": "GF2_PMS2__L1A0001092725-MSS2_24label.png",
+        "label_id": "1corPrVIfEBIisOn6vSY_JbP47n3UDaiL",
+        "rpc_name": "GF2_PMS2__L1A0001092725-MSS2.rpb",
+        "rpc_id": "1ktM6WcXjjE4eXxSDI84kUTD6yYof7TBz",
+        "region": "GF2_PMS2__L1A0001092725-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "22f2251bcf18624da4cf96ea0cc97ab03d974e22c2a3f52c157c9add74ff3c75"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001251799-MSS2.tif",
+        "image_id": "144CDwJ_5hibSStnALeu8tBg09okrs5Wu",
+        "label_name": "GF2_PMS2__L1A0001251799-MSS2_24label.png",
+        "label_id": "1dcb78l7RO1X7NVh92a8J7LQC_H7Twdeh",
+        "rpc_name": "GF2_PMS2__L1A0001251799-MSS2.rpb",
+        "rpc_id": "1mAlUOqujTJj34ewD3QAS4u3ZZsUNAH2z",
+        "region": "GF2_PMS2__L1A0001251799-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "f9d8ac3cc0425ed3220199869080ff4930753a4ba24ff3392cbb5ab44c17aef3"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001251800-MSS2.tif",
+        "image_id": "14DhKP6IsHX8kBaIEj-ivQ2u09akQgjIC",
+        "label_name": "GF2_PMS2__L1A0001251800-MSS2_24label.png",
+        "label_id": "1db-eL736p28GOUsarDsoR4oyhCyuY55H",
+        "rpc_name": "GF2_PMS2__L1A0001251800-MSS2.rpb",
+        "rpc_id": "1m4M2xEdVfVAXGemrkSel-MdBhDO-y5Nt",
+        "region": "GF2_PMS2__L1A0001251799-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "47663ce0c86da461fcf5ccff2933b171a2de58094c49fae088dbf04102680878"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001393716-MSS2.tif",
+        "image_id": "14ybMy4zVIVplGMkiK5WWFrug0KyCQ2c3",
+        "label_name": "GF2_PMS2__L1A0001393716-MSS2_24label.png",
+        "label_id": "1dKtwlmOsE3H3T_rZgks6WDAAdXKkJyDI",
+        "rpc_name": "GF2_PMS2__L1A0001393716-MSS2.rpb",
+        "rpc_id": "1lIpw04qdjZ-qEX7JWPC3GPd0gTZC0DCh",
+        "region": "GF2_PMS2__L1A0001393716-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "ea8580c9a69a994826e7743a7e9e5c00bf9a7af8340b3c45d351a1ae7e2ff94a"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001465929-MSS2.tif",
+        "image_id": "15OlM8RrTmG2IxPzh3Etn4PWnid0RFiGc",
+        "label_name": "GF2_PMS2__L1A0001465929-MSS2_24label.png",
+        "label_id": "1eEfNRuTuRtQ-CSEamG4JUeDBIh8Sijss",
+        "rpc_name": "GF2_PMS2__L1A0001465929-MSS2.rpb",
+        "rpc_id": "1mv1nyAg5GoD0jXSdh7Zyy-1zCGp3Baa4",
+        "region": "GF2_PMS2__L1A0001465929-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "0dd15e8fe215902d870d6ee9a2a17a80d8f4d1059cb89f9968a9f842a04ce907"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001566653-MSS2.tif",
+        "image_id": "16HBi2d6ieLwvtlLIl_AZRWTsjKxeUyw0",
+        "label_name": "GF2_PMS2__L1A0001566653-MSS2_24label.png",
+        "label_id": "1fWGOvCwcaw5Xq8InVRsXJXj9e1j-ov3i",
+        "rpc_name": "GF2_PMS2__L1A0001566653-MSS2.rpb",
+        "rpc_id": "1oHmMwjl7yP57bZE72R_IENGBlKBkvqQ0",
+        "region": "GF2_PMS2__L1A0001566653-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "bd501ea15081c71eed340128da7a780c039eda4bd7f1d974df7515b2fa4ea2cd"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001566654-MSS2.tif",
+        "image_id": "16H_Gezw5bQELDqGnW3lcZrtPgXZkpo5P",
+        "label_name": "GF2_PMS2__L1A0001566654-MSS2_24label.png",
+        "label_id": "1fN_sa1Jh6-KLkqx4DNfwEgXIKYh0bf2U",
+        "rpc_name": "GF2_PMS2__L1A0001566654-MSS2.rpb",
+        "rpc_id": "1oHXs6uMZB35jc0n_q9ImBmrvJbrd1Epb",
+        "region": "GF2_PMS2__L1A0001566653-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "fe71b9b404cae514a4ece683bd3d8c0921babac23ae8846760e4fce350264451"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001577567-MSS2.tif",
+        "image_id": "16VrW3OD7edE_M_YbhGKG0zm3LOsQdK_j",
+        "label_name": "GF2_PMS2__L1A0001577567-MSS2_24label.png",
+        "label_id": "1f6SvtVlMbDvLg9e4yFdG2sprErVJqE3Z",
+        "rpc_name": "GF2_PMS2__L1A0001577567-MSS2.rpb",
+        "rpc_id": "1o8-8izExPTbfQvYZQpz1VbkpZ0CUklS8",
+        "region": "GF2_PMS2__L1A0001577567-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "52433fc9efea6a500674349b67246820188afc7287695dacce3444f0ca66d321"
+      },
+      {
+        "name": "GF2_PMS2__L1A0001757317-MSS2.tif",
+        "image_id": "17Nxayeas8wLDmEyb4iNzuNiZj_cOfZL7",
+        "label_name": "GF2_PMS2__L1A0001757317-MSS2_24label.png",
+        "label_id": "1gG8NypDW0Dr-9E_CRrc-E4XCpxrf13BB",
+        "rpc_name": "GF2_PMS2__L1A0001757317-MSS2.rpb",
+        "rpc_id": "1oqgFJCVvbdYHTu20_arFUeyhoArnvIkz",
+        "region": "GF2_PMS2__L1A0001757317-MSS2.tif",
+        "prior_role": "unseen_scene",
+        "size": [
+          7300,
+          6908
+        ],
+        "rpc_sha256": "280710a474e58d309c515ec24b1626d0f8fe21b262af3fa652b729b10ef76e2a"
+      }
+    ]
+  },
+  "group_counts": {
+    "train": 38,
+    "val": 8,
+    "confirmation": 12
+  },
+  "scene_counts": {
+    "train": 60,
+    "val": 8,
+    "confirmation": 15
+  },
+  "excluded_scenes": [
+    "GF2_PMS1__L1A0000564539-MSS1.tif",
+    "GF2_PMS1__L1A0001104323-MSS1.tif",
+    "GF2_PMS1__L1A0001112719-MSS1.tif",
+    "GF2_PMS1__L1A0001118839-MSS1.tif",
+    "GF2_PMS1__L1A0001344822-MSS1.tif",
+    "GF2_PMS1__L1A0001660727-MSS1.tif",
+    "GF2_PMS1__L1A0001757429-MSS1.tif",
+    "GF2_PMS2__L1A0000564691-MSS2.tif",
+    "GF2_PMS2__L1A0000564692-MSS2.tif",
+    "GF2_PMS2__L1A0000958144-MSS2.tif",
+    "GF2_PMS2__L1A0000958146-MSS2.tif",
+    "GF2_PMS2__L1A0001116443-MSS2.tif",
+    "GF2_PMS2__L1A0001116444-MSS2.tif",
+    "GF2_PMS2__L1A0001119057-MSS2.tif",
+    "GF2_PMS2__L1A0001119060-MSS2.tif",
+    "GF2_PMS2__L1A0001336975-MSS2.tif",
+    "GF2_PMS2__L1A0001723989-MSS2.tif",
+    "GF2_PMS2__L1A0001723991-MSS2.tif",
+    "GF2_PMS2__L1A0001757483-MSS2.tif",
+    "GF2_PMS2__L1A0001757484-MSS2.tif",
+    "GF2_PMS1__L1A0000647767-MSS1.tif",
+    "GF2_PMS1__L1A0000647768-MSS1.tif",
+    "GF2_PMS1__L1A0000647770-MSS1.tif",
+    "GF2_PMS1__L1A0001015646-MSS1.tif",
+    "GF2_PMS1__L1A0001015648-MSS1.tif",
+    "GF2_PMS1__L1A0001015649-MSS1.tif",
+    "GF2_PMS1__L1A0001366278-MSS1.tif",
+    "GF2_PMS1__L1A0001366284-MSS1.tif",
+    "GF2_PMS1__L1A0001395956-MSS1.tif",
+    "GF2_PMS1__L1A0001517689-MSS1.tif",
+    "GF2_PMS1__L1A0001642566-MSS1.tif",
+    "GF2_PMS1__L1A0001767953-MSS1.tif",
+    "GF2_PMS1__L1A0001798942-MSS1.tif",
+    "GF2_PMS1__L1A0001798945-MSS1.tif",
+    "GF2_PMS2__L1A0000647892-MSS2.tif",
+    "GF2_PMS2__L1A0000658636-MSS2.tif",
+    "GF2_PMS2__L1A0000658637-MSS2.tif",
+    "GF2_PMS2__L1A0000718813-MSS2.tif",
+    "GF2_PMS2__L1A0001015594-MSS2.tif",
+    "GF2_PMS2__L1A0001015596-MSS2.tif",
+    "GF2_PMS2__L1A0001015597-MSS2.tif",
+    "GF2_PMS2__L1A0001028977-MSS2.tif",
+    "GF2_PMS2__L1A0001038935-MSS2.tif",
+    "GF2_PMS2__L1A0001038936-MSS2.tif",
+    "GF2_PMS2__L1A0001367840-MSS2.tif",
+    "GF2_PMS2__L1A0001367842-MSS2.tif",
+    "GF2_PMS2__L1A0001396034-MSS2.tif",
+    "GF2_PMS2__L1A0001396036-MSS2.tif",
+    "GF2_PMS2__L1A0001396037-MSS2.tif",
+    "GF2_PMS2__L1A0001396040-MSS2.tif",
+    "GF2_PMS2__L1A0001457157-MSS2.tif",
+    "GF2_PMS2__L1A0001517494-MSS2.tif",
+    "GF2_PMS2__L1A0001563129-MSS2.tif",
+    "GF2_PMS2__L1A0001642620-MSS2.tif",
+    "GF2_PMS2__L1A0001768200-MSS2.tif",
+    "GF2_PMS2__L1A0001799009-MSS2.tif",
+    "GF2_PMS2__L1A0001799015-MSS2.tif",
+    "GF2_PMS1__L1A0001064454-MSS1.tif",
+    "GF2_PMS1__L1A0001670888-MSS1.tif",
+    "GF2_PMS1__L1A0001680851-MSS1.tif",
+    "GF2_PMS1__L1A0001680853-MSS1.tif",
+    "GF2_PMS1__L1A0001680857-MSS1.tif",
+    "GF2_PMS1__L1A0001680858-MSS1.tif",
+    "GF2_PMS2__L1A0001708230-MSS2.tif",
+    "GF2_PMS2__L1A0001708232-MSS2.tif",
+    "GF2_PMS2__L1A0001708259-MSS2.tif",
+    "GF2_PMS2__L1A0001708261-MSS2.tif"
+  ],
+  "selection_used_labels": false,
+  "selection_used_model_scores": false
+}
