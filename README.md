@@ -10,15 +10,13 @@ AgriPSMNet reconstructs fine-resolution agricultural spatial configurations from
 
 The manuscript evaluates agricultural land-cover reconstruction on DynamicEarthNet, registered agricultural parcel reconstruction on AI4Boundaries, and geographic transfer on Five-Billion-Pixels.
 
-## Code and model release
+## Reproducibility materials
 
-This repository currently contains the project README. The source code, trained model weights, data partition files, and reproduction instructions will be released upon acceptance, subject to the dataset licenses.
-
-The release will include instructions for preparing the data, running inference, reproducing the evaluations, and training the models.
+The R2 package includes AgriPSMNet source code, spatial and contextual weights for two domains and three seeds, fixed data partitions, a synthetic example, evaluation scripts, and archived statistics. Download the package and follow the enclosed README to run the CPU quick start and reproduce the frozen-model evaluation. [Release notes](https://github.com/seifer08ms/AgriPSMNet/releases/tag/r2-reproducibility) · [Download ZIP](https://github.com/seifer08ms/AgriPSMNet/releases/download/r2-reproducibility/AgriPSMNet_R2_Reproducibility.zip)
 
 ## Data
 
-DynamicEarthNet, AI4Boundaries, and Five-Billion-Pixels are third-party datasets. Access and use remain subject to their respective licenses and terms.
+DynamicEarthNet, AI4Boundaries, and Five-Billion-Pixels are third-party datasets. Access and use remain subject to their respective licenses and terms. The package provides instructions for obtaining and preparing the original data.
 
 ## Citation
 
